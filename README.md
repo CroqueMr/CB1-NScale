@@ -4,7 +4,7 @@
 
 CB1 NScale integration has been validated in an instrumented LibreELEC × CB1 test build. Follow the LibreELEC × CB1 project for the public build that includes it.
 
-CB1 NScale is a neural video upscaler focused on **reconstructing the UHD master as faithfully as possible** — including small defects, grain, subtle imperfections, fine textures and the original edge character. It aims to restore definition rather than beautify or indiscriminately sharpen the original. Reconstructing missing information is inherently ambiguous: similarity to the master is the objective, not a guarantee of pixel-perfect recovery.
+CB1 NScale is a neural video upscaler focused on **reconstructing the UHD master as faithfully as possible** — including small defects, grain, subtle imperfections, fine textures and the original edge character. It aims to restore definition rather than beautify or indiscriminately sharpen the original. Reconstructing missing information is inherently ambiguous: similarity to the master is the objective.
 
 ## Models
 

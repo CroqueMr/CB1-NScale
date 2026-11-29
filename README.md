@@ -1,4 +1,4 @@
-![CB1 NScale — faithful neural video upscaling](assets/banner.svg)
+![CB1 NScale — faithful neural video upscaling](assets/banner-anthracite.png)
 
 [![Explore the comparison](assets/comparison.svg)](https://croquemr.github.io/CB1-NScale-Comparison/) [![Use CB1 NScale in LibreELEC × CB1](assets/use-nscale.svg)](https://github.com/CroqueMr/libreelec-CB1)
 

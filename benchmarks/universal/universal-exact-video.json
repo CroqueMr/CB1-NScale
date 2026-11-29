@@ -1,0 +1,1663 @@
+{
+  "gpu": "RTX 5090",
+  "runtime": "FFmpeg/libplacebo Vulkan",
+  "frames_per_trial": 24,
+  "cases": [
+    {
+      "case": "480p-4k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/480p/sdr.glsl",
+      "native": [
+        1708,
+        960
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "916a568bd9e85be94b4a9800369e4515",
+          "e9a628161b68a0e13d0ada0a61cc88f6",
+          "af20bd64aa0635074ac2abcb87c10170",
+          "a083efb15a69c35e0a5285e034403f65",
+          "cdece11c49b3c393d108525a9c9d8efd",
+          "21935949e5bc1bc58704191825443b43",
+          "84f318074b5ad85eb8ecda45cc3acf55",
+          "dda058f654831debac4b713b2be59d7b",
+          "c85d6a4c3a6ff7249dca916cbeba8df6",
+          "914b87ce7783cb0f82a017335a368271",
+          "333e8b13864c4055e43dfef604e0caba",
+          "5c6f6940a096544bbd24ea757e262a6b",
+          "4a7f3a5fdb8c9f1d0ecb444d705d2203",
+          "3b5c20043fbb0871d34895a1281101bc",
+          "b685c6870103f86ae76c57e8e86e0f03",
+          "804f77dbadb11cc3f303a893added93a",
+          "e0df3cada905363cb3f05f593d8a0f86",
+          "3958ed16f59d6b0db2131c23e9813c29",
+          "1bfabbff0c60249264335657e4446753",
+          "1b06a8c731acb4e26c23944da4101614",
+          "b30a638d0731911a71dfff3da83cce8a",
+          "70c8040845811fdfaee1c06aa26492a5",
+          "9223c2d3ca44fe11edcdde4463f4be0a",
+          "56266e0b96f5d738ddbb73bce8205502"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 787.05,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "7693bfb50209736a6833d5ade5061bf9",
+          "bc39bfde681ae26c99f7bbcd111cc963",
+          "f1bcc1c1643bdfb98b6fe02cf00d48f7",
+          "50be769f36bf775bb98239b9648c43f8",
+          "f435679ff01c52f3c611c0789c899ab0",
+          "fdd0a20d59b93b3a3b87b8772e940cde",
+          "33029d789ce9bfe3a27098536a7fa90b",
+          "2e5d02c3228c26831b43b67273af3ca2",
+          "9607772efb97049ff030acf2157aa090",
+          "47a931f55696e25f99d7451c54a8d9b2",
+          "462bebc91ecbf153074eda977997699b",
+          "4a44caba3548687b026d8b267f055f67",
+          "35bfed21d9a5e980338d692b738bc10c",
+          "183c1033ce193a5eb33cc2e8a8b0e0aa",
+          "a68b21f668e77bad2581b86f94a8912c",
+          "d91d37716972dac7d7b83cd4d0539016",
+          "1f2ba418d1d4f937b4612d52886e4d9c",
+          "0c083e436861e135213b01b84e873009",
+          "7593daa670b2db09238421ed51350d38",
+          "93fd620521d5040e1b889702e923285c",
+          "567e8d97b3062ac601d799b4b043028a",
+          "dc6b3039fa8e50507bdca1bab48715ec",
+          "44a5f17af80a92a3507273c0b5971db9",
+          "6a5d047eed23eb1dfd77da9d20170ca6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1081.48,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "7693bfb50209736a6833d5ade5061bf9",
+          "bc39bfde681ae26c99f7bbcd111cc963",
+          "f1bcc1c1643bdfb98b6fe02cf00d48f7",
+          "50be769f36bf775bb98239b9648c43f8",
+          "f435679ff01c52f3c611c0789c899ab0",
+          "fdd0a20d59b93b3a3b87b8772e940cde",
+          "33029d789ce9bfe3a27098536a7fa90b",
+          "2e5d02c3228c26831b43b67273af3ca2",
+          "9607772efb97049ff030acf2157aa090",
+          "47a931f55696e25f99d7451c54a8d9b2",
+          "462bebc91ecbf153074eda977997699b",
+          "4a44caba3548687b026d8b267f055f67",
+          "35bfed21d9a5e980338d692b738bc10c",
+          "183c1033ce193a5eb33cc2e8a8b0e0aa",
+          "a68b21f668e77bad2581b86f94a8912c",
+          "d91d37716972dac7d7b83cd4d0539016",
+          "1f2ba418d1d4f937b4612d52886e4d9c",
+          "0c083e436861e135213b01b84e873009",
+          "7593daa670b2db09238421ed51350d38",
+          "93fd620521d5040e1b889702e923285c",
+          "567e8d97b3062ac601d799b4b043028a",
+          "dc6b3039fa8e50507bdca1bab48715ec",
+          "44a5f17af80a92a3507273c0b5971db9",
+          "6a5d047eed23eb1dfd77da9d20170ca6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1079.61,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "480p-4k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/sdr.glsl",
+      "native": [
+        3416,
+        1920
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "916a568bd9e85be94b4a9800369e4515",
+          "e9a628161b68a0e13d0ada0a61cc88f6",
+          "af20bd64aa0635074ac2abcb87c10170",
+          "a083efb15a69c35e0a5285e034403f65",
+          "cdece11c49b3c393d108525a9c9d8efd",
+          "21935949e5bc1bc58704191825443b43",
+          "84f318074b5ad85eb8ecda45cc3acf55",
+          "dda058f654831debac4b713b2be59d7b",
+          "c85d6a4c3a6ff7249dca916cbeba8df6",
+          "914b87ce7783cb0f82a017335a368271",
+          "333e8b13864c4055e43dfef604e0caba",
+          "5c6f6940a096544bbd24ea757e262a6b",
+          "4a7f3a5fdb8c9f1d0ecb444d705d2203",
+          "3b5c20043fbb0871d34895a1281101bc",
+          "b685c6870103f86ae76c57e8e86e0f03",
+          "804f77dbadb11cc3f303a893added93a",
+          "e0df3cada905363cb3f05f593d8a0f86",
+          "3958ed16f59d6b0db2131c23e9813c29",
+          "1bfabbff0c60249264335657e4446753",
+          "1b06a8c731acb4e26c23944da4101614",
+          "b30a638d0731911a71dfff3da83cce8a",
+          "70c8040845811fdfaee1c06aa26492a5",
+          "9223c2d3ca44fe11edcdde4463f4be0a",
+          "56266e0b96f5d738ddbb73bce8205502"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 787.05,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "cde43f2949150d84a18eeda3bc5f96d1",
+          "2fc8cd2e399b16ba891e5b3bb3db7d49",
+          "93bc3ad857c670918b9d7d9ece918899",
+          "b2182a3b7963aef72d93e56496fce795",
+          "d7672335cdd9592c77a0809c633bd31e",
+          "2f98c054d76bea8407e96d2273634839",
+          "f380e4a01fc00ef4c90290577233c134",
+          "e3a8cbc92a9561dc742caf7bf41296ef",
+          "8f7711f48b81f76c225ce24ed77f0195",
+          "869148425e8eedce5f7871802b40a9f6",
+          "850180e1396c3d409b5715c666f16670",
+          "d5b8f530f81bd9eb155fff75365c52d9",
+          "be14501705df87bd281bdb6457847ff6",
+          "2e0d05039a0fcff62b4adc88dfc85694",
+          "f22dc35e53932d56802507ccd3961611",
+          "305459c237c2d5b1e9b85f20fcec4576",
+          "3e8f4829197a6adad67239075df28319",
+          "1776827e9529318bf3d61e6b2bb8a95e",
+          "83077e342076f8d644923f20edf2d3d8",
+          "efd0805834258cfc36feeae93a9bd1cd",
+          "9c74be3a4172cc93625b38f37bb19127",
+          "4ebdadb6b6ed97d7dbee7c0588749f9f",
+          "bd45d87e0506a62438a3710f9af48c34",
+          "892f4a022d52c54bfc9ba4cabc1e8653"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 814.23,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "cde43f2949150d84a18eeda3bc5f96d1",
+          "2fc8cd2e399b16ba891e5b3bb3db7d49",
+          "93bc3ad857c670918b9d7d9ece918899",
+          "b2182a3b7963aef72d93e56496fce795",
+          "d7672335cdd9592c77a0809c633bd31e",
+          "2f98c054d76bea8407e96d2273634839",
+          "f380e4a01fc00ef4c90290577233c134",
+          "e3a8cbc92a9561dc742caf7bf41296ef",
+          "8f7711f48b81f76c225ce24ed77f0195",
+          "869148425e8eedce5f7871802b40a9f6",
+          "850180e1396c3d409b5715c666f16670",
+          "d5b8f530f81bd9eb155fff75365c52d9",
+          "be14501705df87bd281bdb6457847ff6",
+          "2e0d05039a0fcff62b4adc88dfc85694",
+          "f22dc35e53932d56802507ccd3961611",
+          "305459c237c2d5b1e9b85f20fcec4576",
+          "3e8f4829197a6adad67239075df28319",
+          "1776827e9529318bf3d61e6b2bb8a95e",
+          "83077e342076f8d644923f20edf2d3d8",
+          "efd0805834258cfc36feeae93a9bd1cd",
+          "9c74be3a4172cc93625b38f37bb19127",
+          "4ebdadb6b6ed97d7dbee7c0588749f9f",
+          "bd45d87e0506a62438a3710f9af48c34",
+          "892f4a022d52c54bfc9ba4cabc1e8653"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 871.65,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "480p-4k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/480p/hdr10.glsl",
+      "native": [
+        1708,
+        960
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "83bcc0809af6f8748f6b223514c606f6",
+          "226405a60955088c585bc4629dfffe1c",
+          "dd57ba98257b398b859b74d3657c3d07",
+          "e06d21e7827ed05bc44f5d2fe9055e6d",
+          "70541cd6ecf038a0fb99474281298d8a",
+          "0a691f9efd23de5fc66b41d9b1c82437",
+          "d91d39566cf5db64f348faf270ba7d58",
+          "82317948525969147f9ca30390bab68a",
+          "ec83b788146f51ecf9679c3cf44c0655",
+          "03b538c10aebf1e5e8f092d4a5b8e990",
+          "28b0845d29b373c05738f4ab0da04432",
+          "13b7ea8043d230dd8bf89e35ce4b5591",
+          "c553bfaefef9b4d1bfbfe06b78ec658d",
+          "9a99b312f50b5aee2812cd4e6bd65315",
+          "6c6bc4deeefe87f1eb851a6e9cbfacfa",
+          "08bc5fe81c5c2f26bdb2c9a847eed20d",
+          "47e99cfbc7c4416edf0fc4e16c8938cd",
+          "1707ba67405cddfd46a8deefc2678454",
+          "f2bc6c2010d3935304db3df6cc9302aa",
+          "1dca9823d866956ef7473cc95b1437ff",
+          "873debe804b170fcee49f37be710f244",
+          "41d43b4d02074faeb14c8f35270076f1",
+          "a9a9027ac41745f7bcb9bc0033e54bdd",
+          "9434fa1253bb3bfd71c4cf24931f3391"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1068.4,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "4a77d9d45d797b7878442aaa8b8d6154",
+          "2423e922c38e17c38b84cdb352dbc42c",
+          "e9bb9bebee99e2086d790f1c6456d7f2",
+          "a8210802e210bb4066cd22321a361328",
+          "c9ae0fc6c6c309545e2c84991787ed7d",
+          "704c95d2bbeedb179e82bbc212c976b7",
+          "cafda81cd60b40d4082017361f3a987c",
+          "801e5e9d9bfe3cabba5f6e3e3233404d",
+          "9eb3448d8fb4004993caabdbec382f4a",
+          "bbf03128faf6bebe8b972b14bf332f16",
+          "5786ace46105c92b1c3e0abbdaee7f97",
+          "5b9ce27c16902f4eeaa85d69f843582d",
+          "672446b9d8412bbf8ea4c18e881b1c9b",
+          "4444ac32239b375b5801590245993896",
+          "c7f8b837c59531351aa09199000868a6",
+          "bed89b5ae5955e09a12b9faecfeda1bf",
+          "f627dbdff7005983b5d54d6fa5e0e05f",
+          "ccc6944c81ddaec7794c211ce10b57e9",
+          "4dbe2de74c3ecd80fbcf4b04b9363071",
+          "47dc8ae41f103b2f154c23603d8ffe5d",
+          "6cd040dc9f34e8529918bb56ce200cad",
+          "8defbece6b12c2aff927fd2e27e4f860",
+          "43a4ad9227a6dcae81bd0bb82dc3785f",
+          "823f7ddcbce6cfe7110452d6cb1e57d4"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1382.07,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "4a77d9d45d797b7878442aaa8b8d6154",
+          "2423e922c38e17c38b84cdb352dbc42c",
+          "e9bb9bebee99e2086d790f1c6456d7f2",
+          "a8210802e210bb4066cd22321a361328",
+          "c9ae0fc6c6c309545e2c84991787ed7d",
+          "704c95d2bbeedb179e82bbc212c976b7",
+          "cafda81cd60b40d4082017361f3a987c",
+          "801e5e9d9bfe3cabba5f6e3e3233404d",
+          "9eb3448d8fb4004993caabdbec382f4a",
+          "bbf03128faf6bebe8b972b14bf332f16",
+          "5786ace46105c92b1c3e0abbdaee7f97",
+          "5b9ce27c16902f4eeaa85d69f843582d",
+          "672446b9d8412bbf8ea4c18e881b1c9b",
+          "4444ac32239b375b5801590245993896",
+          "c7f8b837c59531351aa09199000868a6",
+          "bed89b5ae5955e09a12b9faecfeda1bf",
+          "f627dbdff7005983b5d54d6fa5e0e05f",
+          "ccc6944c81ddaec7794c211ce10b57e9",
+          "4dbe2de74c3ecd80fbcf4b04b9363071",
+          "47dc8ae41f103b2f154c23603d8ffe5d",
+          "6cd040dc9f34e8529918bb56ce200cad",
+          "8defbece6b12c2aff927fd2e27e4f860",
+          "43a4ad9227a6dcae81bd0bb82dc3785f",
+          "823f7ddcbce6cfe7110452d6cb1e57d4"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1388.12,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "480p-4k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/hdr10.glsl",
+      "native": [
+        3416,
+        1920
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "83bcc0809af6f8748f6b223514c606f6",
+          "226405a60955088c585bc4629dfffe1c",
+          "dd57ba98257b398b859b74d3657c3d07",
+          "e06d21e7827ed05bc44f5d2fe9055e6d",
+          "70541cd6ecf038a0fb99474281298d8a",
+          "0a691f9efd23de5fc66b41d9b1c82437",
+          "d91d39566cf5db64f348faf270ba7d58",
+          "82317948525969147f9ca30390bab68a",
+          "ec83b788146f51ecf9679c3cf44c0655",
+          "03b538c10aebf1e5e8f092d4a5b8e990",
+          "28b0845d29b373c05738f4ab0da04432",
+          "13b7ea8043d230dd8bf89e35ce4b5591",
+          "c553bfaefef9b4d1bfbfe06b78ec658d",
+          "9a99b312f50b5aee2812cd4e6bd65315",
+          "6c6bc4deeefe87f1eb851a6e9cbfacfa",
+          "08bc5fe81c5c2f26bdb2c9a847eed20d",
+          "47e99cfbc7c4416edf0fc4e16c8938cd",
+          "1707ba67405cddfd46a8deefc2678454",
+          "f2bc6c2010d3935304db3df6cc9302aa",
+          "1dca9823d866956ef7473cc95b1437ff",
+          "873debe804b170fcee49f37be710f244",
+          "41d43b4d02074faeb14c8f35270076f1",
+          "a9a9027ac41745f7bcb9bc0033e54bdd",
+          "9434fa1253bb3bfd71c4cf24931f3391"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1068.4,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "0332409dea3bbeedce2bf7d12dcefcf7",
+          "6726731fa378e5b55bfc4c27e4b643c1",
+          "c9957a591ed4fa3e383e53f4a377dfbc",
+          "e04e8b88eb8b05ec33e5bbda58e7c9a5",
+          "78bca494fa2f05ec9df8b7cde52811c1",
+          "14d47a4f8b4755d399b6b35bf77ab834",
+          "fef5870709c6e49906d9ee4b1efc2392",
+          "aefcc04284f994ae7e0ef59ac3a4dcc6",
+          "aac6232a2588818698564eb5d3e7ab74",
+          "68c77b842cfbd137e4debb7669ff556e",
+          "0d889fb271388998a9717137b85e03ff",
+          "029bf1dcc249db3830be72d0697fd650",
+          "6f2e37e20b82a69b0aca61e80188547c",
+          "f3fc09874932a87c2debb3e98f467568",
+          "3a2fb48e3c53f02e5decedb5ba2c0340",
+          "9c60b35bacf191c036d230ef6aa65b07",
+          "2ffa761787501af68278b66826bd2f9d",
+          "97ee3744a326b9bc6e131d31b6b17a13",
+          "c5cafdd35b009bf5867a61211ac2915f",
+          "8055f6b309c3bb4a47f6068e0e8572f9",
+          "8d10f4a49e7b8a5a1213ef290d776ddf",
+          "328557d234b6bf1f2b7c94f23e403bee",
+          "57e0c2fed27ade4819289c08024e3433",
+          "7cfd00fb3f80b4c16b31eb439abf7343"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1130.26,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "0332409dea3bbeedce2bf7d12dcefcf7",
+          "6726731fa378e5b55bfc4c27e4b643c1",
+          "c9957a591ed4fa3e383e53f4a377dfbc",
+          "e04e8b88eb8b05ec33e5bbda58e7c9a5",
+          "78bca494fa2f05ec9df8b7cde52811c1",
+          "14d47a4f8b4755d399b6b35bf77ab834",
+          "fef5870709c6e49906d9ee4b1efc2392",
+          "aefcc04284f994ae7e0ef59ac3a4dcc6",
+          "aac6232a2588818698564eb5d3e7ab74",
+          "68c77b842cfbd137e4debb7669ff556e",
+          "0d889fb271388998a9717137b85e03ff",
+          "029bf1dcc249db3830be72d0697fd650",
+          "6f2e37e20b82a69b0aca61e80188547c",
+          "f3fc09874932a87c2debb3e98f467568",
+          "3a2fb48e3c53f02e5decedb5ba2c0340",
+          "9c60b35bacf191c036d230ef6aa65b07",
+          "2ffa761787501af68278b66826bd2f9d",
+          "97ee3744a326b9bc6e131d31b6b17a13",
+          "c5cafdd35b009bf5867a61211ac2915f",
+          "8055f6b309c3bb4a47f6068e0e8572f9",
+          "8d10f4a49e7b8a5a1213ef290d776ddf",
+          "328557d234b6bf1f2b7c94f23e403bee",
+          "57e0c2fed27ade4819289c08024e3433",
+          "7cfd00fb3f80b4c16b31eb439abf7343"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1123.8,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "720p-4k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/720p/sdr.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400,
+          14745600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "cd315fae242d3d2a7106254b365e17f8",
+          "2e83043ae93fede8b6bd9b7264e300f4",
+          "8895b7c9a1e7166572194712d69d3f0c",
+          "893f229cdd3f59fb25f6e83dfa993403",
+          "a36c4b96423761309830fe077742b75f",
+          "62b0ddd4ad481bdd8df2527454886e55",
+          "5844e49ade6ac63b6b256b062da23772",
+          "714f69125a4ab7877368cd993e11daba",
+          "0d97c8e750c6213ce3ec4a62271d9cb8",
+          "13d3841a7dbf49009a8c19c9e27cf70a",
+          "912939e8d9a02a55bfe8acdb1d16c539",
+          "6358c1d130c672ee7b6de389d01f98d8",
+          "5f0431a3d5438d886800a7758d63548a",
+          "3a9197c8fd8cf5fcb2f7634b6ada8fb3",
+          "75c5da5877e6ea36aac6a3c3657863d8",
+          "e88d9dcffddbdfd1f0ad54cda95ba2ce",
+          "ddb707cbe36675dc25130f210293e56d",
+          "8f56f349578354809425d92a49d3ab11",
+          "10330b2a7a2bd7bf6a0c3b20e2b2e758",
+          "2b246e27403da535d2e81abd93884c65",
+          "c94df58ad3d0bf4c8f41a773eb5dd2ac",
+          "95c54e6bd9dcfb5f3959adbb778cedf9",
+          "7c74fccff009da57b66b802cde1a52ff",
+          "68e1f2484c8622fc85c1654cc24e9f57"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 788.46,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "5c00c3d0e5ff957a142368c51e57f9fd",
+          "1b59bc349530027948bf2f95abea9b97",
+          "b16f92760c8d78dd1f880069300e1893",
+          "6f88c11a636d16a25e2b493ffbd9f236",
+          "268c55d63bffedfd6c5ad3940d66a5c7",
+          "f788248938bc67e7f1e46ec01ce51d83",
+          "d46eef4b25e3e168d3642bc018854cef",
+          "66a7d21d48cddceea45cf9c7def24f78",
+          "5f798d757f7e0b65b02d2dd309857573",
+          "54ebc83c06809085b5b170e3a049e4ee",
+          "5f6a53ae3619f44986a9d839f118dd4c",
+          "06c0903655c06bb2706cbb85ba34ba69",
+          "938032516f2531afc47bc91c42a77c24",
+          "f9223db28f832b825b32dc6d99853e5e",
+          "cbf28bd047745565d22bdeb6bc196023",
+          "be90b3fc6baac0078dbe8408d4212fde",
+          "c8ababb89adad00262f43f084e5270c2",
+          "a2d979c17dbb8e217e970d9713385a55",
+          "bdf41dcfc89b2db1ab13fa21f353328f",
+          "e89ccdf866ec9eb602dca0b55d910a25",
+          "cb5d9c63635f756671a034632d0ebeac",
+          "269f9bee352bd948d8de9153d7b802e6",
+          "113819f81622ace45deb4b6ea56d2183",
+          "7534b9101830bb65bf45a3abb3484fbe"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 968.98,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "5c00c3d0e5ff957a142368c51e57f9fd",
+          "1b59bc349530027948bf2f95abea9b97",
+          "b16f92760c8d78dd1f880069300e1893",
+          "6f88c11a636d16a25e2b493ffbd9f236",
+          "268c55d63bffedfd6c5ad3940d66a5c7",
+          "f788248938bc67e7f1e46ec01ce51d83",
+          "d46eef4b25e3e168d3642bc018854cef",
+          "66a7d21d48cddceea45cf9c7def24f78",
+          "5f798d757f7e0b65b02d2dd309857573",
+          "54ebc83c06809085b5b170e3a049e4ee",
+          "5f6a53ae3619f44986a9d839f118dd4c",
+          "06c0903655c06bb2706cbb85ba34ba69",
+          "938032516f2531afc47bc91c42a77c24",
+          "f9223db28f832b825b32dc6d99853e5e",
+          "cbf28bd047745565d22bdeb6bc196023",
+          "be90b3fc6baac0078dbe8408d4212fde",
+          "c8ababb89adad00262f43f084e5270c2",
+          "a2d979c17dbb8e217e970d9713385a55",
+          "bdf41dcfc89b2db1ab13fa21f353328f",
+          "e89ccdf866ec9eb602dca0b55d910a25",
+          "cb5d9c63635f756671a034632d0ebeac",
+          "269f9bee352bd948d8de9153d7b802e6",
+          "113819f81622ace45deb4b6ea56d2183",
+          "7534b9101830bb65bf45a3abb3484fbe"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 960.37,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "720p-4k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "cd315fae242d3d2a7106254b365e17f8",
+          "2e83043ae93fede8b6bd9b7264e300f4",
+          "8895b7c9a1e7166572194712d69d3f0c",
+          "893f229cdd3f59fb25f6e83dfa993403",
+          "a36c4b96423761309830fe077742b75f",
+          "62b0ddd4ad481bdd8df2527454886e55",
+          "5844e49ade6ac63b6b256b062da23772",
+          "714f69125a4ab7877368cd993e11daba",
+          "0d97c8e750c6213ce3ec4a62271d9cb8",
+          "13d3841a7dbf49009a8c19c9e27cf70a",
+          "912939e8d9a02a55bfe8acdb1d16c539",
+          "6358c1d130c672ee7b6de389d01f98d8",
+          "5f0431a3d5438d886800a7758d63548a",
+          "3a9197c8fd8cf5fcb2f7634b6ada8fb3",
+          "75c5da5877e6ea36aac6a3c3657863d8",
+          "e88d9dcffddbdfd1f0ad54cda95ba2ce",
+          "ddb707cbe36675dc25130f210293e56d",
+          "8f56f349578354809425d92a49d3ab11",
+          "10330b2a7a2bd7bf6a0c3b20e2b2e758",
+          "2b246e27403da535d2e81abd93884c65",
+          "c94df58ad3d0bf4c8f41a773eb5dd2ac",
+          "95c54e6bd9dcfb5f3959adbb778cedf9",
+          "7c74fccff009da57b66b802cde1a52ff",
+          "68e1f2484c8622fc85c1654cc24e9f57"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 788.46,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "5343f877884dd324da8b8fa279b0d2d6",
+          "1745aa55d977dd4aa810ff601b15f2cb",
+          "eda2f6d56882b229f26538cde7cd5ff0",
+          "7c44a573e6b679e919cc8183c9b724ee",
+          "1fde2a94b30643917344b420776ee05e",
+          "821a3e63efd8634ea2e225135552c8ca",
+          "8ec2aff1a424216bb6aad3090db77c1f",
+          "48fd3323cbc70e0f990def7a24dc8a7b",
+          "4a58acc9af790a55a0e5869bb4924d7d",
+          "726df92cc4b3e0b0b786ca58f49536c5",
+          "19698bdb7f3ec82dc7a4b1f5325114df",
+          "02e79ef1b89d8236123fe803554fa9b8",
+          "b20daa1fea844603eb6d2948a587676e",
+          "1c54fba1d0167d763f5e0e6684455d03",
+          "f53c448a132d332284c581dea1ac7f95",
+          "8fa6790aac09b865fd4a0583f237597f",
+          "9cf5865c2d8e3792287000d36ec7998f",
+          "e08721fe07351e134501de53afc322f4",
+          "024c9b4a096ec9bf94f3ec4d47c5218e",
+          "7334651f5dda415bc90978084c15cf20",
+          "2cac5e6dfbc5b23ed9200778dc5c8d5c",
+          "3ddcf3990e3aafbf77f450b2c84a1dba",
+          "ee847765fb9af2ae4d3a36762cfe702d",
+          "a5342d588bbdbbd5cf1956780d98d1d9"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 815.58,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "5343f877884dd324da8b8fa279b0d2d6",
+          "1745aa55d977dd4aa810ff601b15f2cb",
+          "eda2f6d56882b229f26538cde7cd5ff0",
+          "7c44a573e6b679e919cc8183c9b724ee",
+          "1fde2a94b30643917344b420776ee05e",
+          "821a3e63efd8634ea2e225135552c8ca",
+          "8ec2aff1a424216bb6aad3090db77c1f",
+          "48fd3323cbc70e0f990def7a24dc8a7b",
+          "4a58acc9af790a55a0e5869bb4924d7d",
+          "726df92cc4b3e0b0b786ca58f49536c5",
+          "19698bdb7f3ec82dc7a4b1f5325114df",
+          "02e79ef1b89d8236123fe803554fa9b8",
+          "b20daa1fea844603eb6d2948a587676e",
+          "1c54fba1d0167d763f5e0e6684455d03",
+          "f53c448a132d332284c581dea1ac7f95",
+          "8fa6790aac09b865fd4a0583f237597f",
+          "9cf5865c2d8e3792287000d36ec7998f",
+          "e08721fe07351e134501de53afc322f4",
+          "024c9b4a096ec9bf94f3ec4d47c5218e",
+          "7334651f5dda415bc90978084c15cf20",
+          "2cac5e6dfbc5b23ed9200778dc5c8d5c",
+          "3ddcf3990e3aafbf77f450b2c84a1dba",
+          "ee847765fb9af2ae4d3a36762cfe702d",
+          "a5342d588bbdbbd5cf1956780d98d1d9"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 815.58,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "720p-4k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/720p/hdr10.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400,
+          14745600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "ed3f0baff253d73686e54db4ef5d7738",
+          "c0a0d52a03be14718a83d104035765ad",
+          "b64cf81a132c0ed24307cb5125548399",
+          "f0c794f03266d52b35a97fbf17865326",
+          "a695e05f140de4e579c9559e9a1a2f52",
+          "e3a20809af6bb96c978c37f34ca7f78c",
+          "e84b21bcd17b941901c00dbfd57c9ab8",
+          "637d7957ef52afe16955f36ab7350d75",
+          "0786f66fec4edd29bb9c703bf686832f",
+          "9ef9b7f9bdf72f822c8cedf50a919cef",
+          "57342066afc1ce75f40d1b2c3c6c3a84",
+          "b402d152fa0a5af8dd9a8777e8e2dee9",
+          "8fe2314b7611414abe442d6d840a0a85",
+          "c3f2fdddbd9d6a9f09ad695ee1057846",
+          "54c898ef032c0ca5245946d353034390",
+          "c50153331a24370c47b63592bae33f34",
+          "1629bfaf3b7ad83db80d1128cf914bc6",
+          "be61b8c67dd7b08286d9f0898c35f3c6",
+          "5af49d2679452ee31e3c9a850654a1c3",
+          "edc06de91a68fbffbdc6c7e02cd2785b",
+          "797f544cf2e3cf40bcdce41e5424c462",
+          "792e5e2966325930d95150be1e76a53f",
+          "9f7e9f130f2cd1de10262bd5e10b2a46",
+          "1a1421649bc6f946ca98ab0dff14bef6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1080.0,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "c1d1eaede70244798a5bdce456e66c88",
+          "3acf6c7c14770154b4f58edf566bfe47",
+          "c8a96b1354882127cf07da539aa089ad",
+          "72766541920c7498bba33eff1c7db5d8",
+          "c3715651dedb08bdcf45bbde47c08cc5",
+          "3b0d09bb87b3b118813c32fa7d67a4f2",
+          "7cff20fe50a637739b0cf8a722792685",
+          "9ef98e757316ddb8dc92c7545dc48cb7",
+          "a9467e1a6fed13503fc8b9cb45aeb0f6",
+          "f3c229ec408ff42b7065073cfa442931",
+          "fe3bd6ba6918a91b42c3a5847c1e73f4",
+          "c09e482c0515e4de00a3865b1f297204",
+          "335eb247a8c0f3161ec5541f903f8d19",
+          "b6bc0383820162063ae826af1c2066f4",
+          "a4d495a06db575d92bd0e91d603b49bd",
+          "7b14aa4ad096cf12eb06345600dc5e30",
+          "43b3e18518365595909073dac334eea9",
+          "fb7f5cc1912d5d2b7f035c1ed9ece667",
+          "a0ca3365b091f0d039336478d674c48f",
+          "67e7444e9cfdea0ee2016516c5605293",
+          "2a411d5f319469208e8b2f6b3f9b3559",
+          "c156e95fcef1f567076aaa250511445a",
+          "f188e43e83709e94d231699aaddf195c",
+          "937d8eb3a813dbb3e6504a636c4df96a"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1267.67,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "c1d1eaede70244798a5bdce456e66c88",
+          "3acf6c7c14770154b4f58edf566bfe47",
+          "c8a96b1354882127cf07da539aa089ad",
+          "72766541920c7498bba33eff1c7db5d8",
+          "c3715651dedb08bdcf45bbde47c08cc5",
+          "3b0d09bb87b3b118813c32fa7d67a4f2",
+          "7cff20fe50a637739b0cf8a722792685",
+          "9ef98e757316ddb8dc92c7545dc48cb7",
+          "a9467e1a6fed13503fc8b9cb45aeb0f6",
+          "f3c229ec408ff42b7065073cfa442931",
+          "fe3bd6ba6918a91b42c3a5847c1e73f4",
+          "c09e482c0515e4de00a3865b1f297204",
+          "335eb247a8c0f3161ec5541f903f8d19",
+          "b6bc0383820162063ae826af1c2066f4",
+          "a4d495a06db575d92bd0e91d603b49bd",
+          "7b14aa4ad096cf12eb06345600dc5e30",
+          "43b3e18518365595909073dac334eea9",
+          "fb7f5cc1912d5d2b7f035c1ed9ece667",
+          "a0ca3365b091f0d039336478d674c48f",
+          "67e7444e9cfdea0ee2016516c5605293",
+          "2a411d5f319469208e8b2f6b3f9b3559",
+          "c156e95fcef1f567076aaa250511445a",
+          "f188e43e83709e94d231699aaddf195c",
+          "937d8eb3a813dbb3e6504a636c4df96a"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1275.85,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "720p-4k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "ed3f0baff253d73686e54db4ef5d7738",
+          "c0a0d52a03be14718a83d104035765ad",
+          "b64cf81a132c0ed24307cb5125548399",
+          "f0c794f03266d52b35a97fbf17865326",
+          "a695e05f140de4e579c9559e9a1a2f52",
+          "e3a20809af6bb96c978c37f34ca7f78c",
+          "e84b21bcd17b941901c00dbfd57c9ab8",
+          "637d7957ef52afe16955f36ab7350d75",
+          "0786f66fec4edd29bb9c703bf686832f",
+          "9ef9b7f9bdf72f822c8cedf50a919cef",
+          "57342066afc1ce75f40d1b2c3c6c3a84",
+          "b402d152fa0a5af8dd9a8777e8e2dee9",
+          "8fe2314b7611414abe442d6d840a0a85",
+          "c3f2fdddbd9d6a9f09ad695ee1057846",
+          "54c898ef032c0ca5245946d353034390",
+          "c50153331a24370c47b63592bae33f34",
+          "1629bfaf3b7ad83db80d1128cf914bc6",
+          "be61b8c67dd7b08286d9f0898c35f3c6",
+          "5af49d2679452ee31e3c9a850654a1c3",
+          "edc06de91a68fbffbdc6c7e02cd2785b",
+          "797f544cf2e3cf40bcdce41e5424c462",
+          "792e5e2966325930d95150be1e76a53f",
+          "9f7e9f130f2cd1de10262bd5e10b2a46",
+          "1a1421649bc6f946ca98ab0dff14bef6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1080.0,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "6dff90ed85148fc38ccb6136bc5f03e4",
+          "cba1ef6873902320bf1cede29157de8f",
+          "17a62e0c72622311926c7f3623eaf394",
+          "301ef5a85b71419f75d6d2a843774327",
+          "3b3098dfc48553abddb6179f9f1e5c94",
+          "940df085325b56451439f3b6e0ff54a4",
+          "8ab676cb1ca41db2bd3784498a0c11e5",
+          "8e249ae568fdb4d73d96543e0df4d71c",
+          "cadd2679c6d335caa2456d6a34b9a25f",
+          "0a2ce49786575518bc0e0564e2b4aa78",
+          "3fcc7aa91122b807b0088dd7f1e8f881",
+          "fbd64406665a6bca0514e78c3d88a56c",
+          "84cb7726c5f6d384148701d243370052",
+          "7c6d2abbbb4fc662c9542147edc3b910",
+          "df1b4577daa430397abd588cfc89bcba",
+          "90be31dd419c1868bb162adcfbf3b74a",
+          "e6a25d766b48d34621594b1545b1bd48",
+          "ff6f46580cf1b544f059f44b7337aea4",
+          "9faf8338336fb8e080a55759d2090343",
+          "460fec48120f6f44ddbd95f8d062a8e8",
+          "a1825540d210619c195061a0a936dfd0",
+          "13c763ff7ce67ee709e964d16553ae41",
+          "f68aa515fafa656cb3f2ff8e6f4f1726",
+          "b50bfc3714cc8bd9a71bf625460eda09"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1128.13,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "6dff90ed85148fc38ccb6136bc5f03e4",
+          "cba1ef6873902320bf1cede29157de8f",
+          "17a62e0c72622311926c7f3623eaf394",
+          "301ef5a85b71419f75d6d2a843774327",
+          "3b3098dfc48553abddb6179f9f1e5c94",
+          "940df085325b56451439f3b6e0ff54a4",
+          "8ab676cb1ca41db2bd3784498a0c11e5",
+          "8e249ae568fdb4d73d96543e0df4d71c",
+          "cadd2679c6d335caa2456d6a34b9a25f",
+          "0a2ce49786575518bc0e0564e2b4aa78",
+          "3fcc7aa91122b807b0088dd7f1e8f881",
+          "fbd64406665a6bca0514e78c3d88a56c",
+          "84cb7726c5f6d384148701d243370052",
+          "7c6d2abbbb4fc662c9542147edc3b910",
+          "df1b4577daa430397abd588cfc89bcba",
+          "90be31dd419c1868bb162adcfbf3b74a",
+          "e6a25d766b48d34621594b1545b1bd48",
+          "ff6f46580cf1b544f059f44b7337aea4",
+          "9faf8338336fb8e080a55759d2090343",
+          "460fec48120f6f44ddbd95f8d062a8e8",
+          "a1825540d210619c195061a0a936dfd0",
+          "13c763ff7ce67ee709e964d16553ae41",
+          "f68aa515fafa656cb3f2ff8e6f4f1726",
+          "b50bfc3714cc8bd9a71bf625460eda09"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1123.38,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "1080p-4k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "d67d3533dfca942be147dc209b7866d0",
+          "fdffc5a3716b201a445c50182cd85498",
+          "fa3c89603e0fab9bf9a63d7a99992e12",
+          "0954ce812c81c1c757db531ee9ac3391",
+          "3f727433ea39adbe96808f181a01ee7c",
+          "b1b15ea8c02f7c21293dd3fbb1a2f2fa",
+          "21a57a6c8b98a8ba31589b16ff5fba2a",
+          "76099893f98981f775dea5d087bfba95",
+          "370d5a3ca6c2bf372405f36d8c26bd31",
+          "e2de783b572ba36eb6a39b80e5a8ee2f",
+          "93863a9aa35d8020844bb6bf90cfd4e3",
+          "9801e35043f76d8dde4d356a2e22606e",
+          "832e4ff1f0f1870cdc7c119d35594880",
+          "22d3677071fdce8724297ef24a3c99c2",
+          "6bdc2907a1711cfca4bfed610a697db8",
+          "b66d7b19ee4f545ec4519979025865e8",
+          "5238e001691a7e600a4264ad02da3230",
+          "bb903b72a626b1cd47865b7ada7a7726",
+          "d5ab1e271caab72146ecfc3c84933f54",
+          "c7161330441d8cea41de8c0bf0ab479e",
+          "d60738ce6b4322ca405257c430a92589",
+          "45df40b3fb051ff10e55ec615c8031b2",
+          "baad1150c2b98604cea082ee9ddb8cea",
+          "bbc8bbd1ee1839c390bb23431a806160"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 781.81,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "2963ed3e4cc3d7a907c423ec8318fe37",
+          "07b30eeb7123b6a9a4598e686d54ce95",
+          "5cd4d7e24bc050308820368b66365ed7",
+          "3526e4d5edb5d278b17f1cb489cff586",
+          "8d6ecd4015cc8e304c30cb2008b77984",
+          "b77bdeb2a225575f470c52253e95e424",
+          "e7f1b5238d3f1013945839134833ac45",
+          "36c3b88692941b005a7dd3ce672b265d",
+          "225ae0d5e53f0528075b74c215b4d15c",
+          "277047ddce49ed961bbc032a28e27def",
+          "0fd95f5bbedfedaa197f7eb6ebe669f0",
+          "b96c220754dc6a4fa12e6f0e76449106",
+          "7383f268ad3b1a5c1a118aaf6e5fa706",
+          "4c000c8a7a4eae0f09c561242c56676c",
+          "9d99933cf6092bc293d89834707db6f0",
+          "c48a60468e946aac08b6a8724819c0bd",
+          "04fb8b35dd782dcbdb5d258b45ea6cf8",
+          "65d227fa3f3bf513016f0e147835c1dc",
+          "7df47c9d21319d017d569ea21a2e76ad",
+          "7f3ea9357c7d1b9ba114c7254384f77d",
+          "0a93408db70f368811da555239c3a97d",
+          "77501030c08c2851caa21e3ddfa8f236",
+          "86ec2a82b8827949ffcfaa97b9ea068f",
+          "30b0f8917bf312afa2b1286623d3277a"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 904.28,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "2963ed3e4cc3d7a907c423ec8318fe37",
+          "07b30eeb7123b6a9a4598e686d54ce95",
+          "5cd4d7e24bc050308820368b66365ed7",
+          "3526e4d5edb5d278b17f1cb489cff586",
+          "8d6ecd4015cc8e304c30cb2008b77984",
+          "b77bdeb2a225575f470c52253e95e424",
+          "e7f1b5238d3f1013945839134833ac45",
+          "36c3b88692941b005a7dd3ce672b265d",
+          "225ae0d5e53f0528075b74c215b4d15c",
+          "277047ddce49ed961bbc032a28e27def",
+          "0fd95f5bbedfedaa197f7eb6ebe669f0",
+          "b96c220754dc6a4fa12e6f0e76449106",
+          "7383f268ad3b1a5c1a118aaf6e5fa706",
+          "4c000c8a7a4eae0f09c561242c56676c",
+          "9d99933cf6092bc293d89834707db6f0",
+          "c48a60468e946aac08b6a8724819c0bd",
+          "04fb8b35dd782dcbdb5d258b45ea6cf8",
+          "65d227fa3f3bf513016f0e147835c1dc",
+          "7df47c9d21319d017d569ea21a2e76ad",
+          "7f3ea9357c7d1b9ba114c7254384f77d",
+          "0a93408db70f368811da555239c3a97d",
+          "77501030c08c2851caa21e3ddfa8f236",
+          "86ec2a82b8827949ffcfaa97b9ea068f",
+          "30b0f8917bf312afa2b1286623d3277a"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 903.17,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "1080p-4k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "d67d3533dfca942be147dc209b7866d0",
+          "fdffc5a3716b201a445c50182cd85498",
+          "fa3c89603e0fab9bf9a63d7a99992e12",
+          "0954ce812c81c1c757db531ee9ac3391",
+          "3f727433ea39adbe96808f181a01ee7c",
+          "b1b15ea8c02f7c21293dd3fbb1a2f2fa",
+          "21a57a6c8b98a8ba31589b16ff5fba2a",
+          "76099893f98981f775dea5d087bfba95",
+          "370d5a3ca6c2bf372405f36d8c26bd31",
+          "e2de783b572ba36eb6a39b80e5a8ee2f",
+          "93863a9aa35d8020844bb6bf90cfd4e3",
+          "9801e35043f76d8dde4d356a2e22606e",
+          "832e4ff1f0f1870cdc7c119d35594880",
+          "22d3677071fdce8724297ef24a3c99c2",
+          "6bdc2907a1711cfca4bfed610a697db8",
+          "b66d7b19ee4f545ec4519979025865e8",
+          "5238e001691a7e600a4264ad02da3230",
+          "bb903b72a626b1cd47865b7ada7a7726",
+          "d5ab1e271caab72146ecfc3c84933f54",
+          "c7161330441d8cea41de8c0bf0ab479e",
+          "d60738ce6b4322ca405257c430a92589",
+          "45df40b3fb051ff10e55ec615c8031b2",
+          "baad1150c2b98604cea082ee9ddb8cea",
+          "bbc8bbd1ee1839c390bb23431a806160"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 781.81,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "c44c59667975e37423190efb732a090d",
+          "9808b5e63bed6297de95d136a7a5a749",
+          "0a3578e2d00a4122f72f0b4dfed1c36c",
+          "3af10a73fea9adbebe48d676b69f3d63",
+          "8398c24f07502a557efd7380697b7bc0",
+          "6467c280b89bc4759bd5de840b3aad76",
+          "1885974b611ba95cd8f9d5bcd92bdd8f",
+          "912aeec185021fba827b97ea83376c84",
+          "16bf34a7c231907b6f55a82f94267e74",
+          "e6fe9a3f3fa1a1bd5d8e7e487b2aa5c4",
+          "9a127cfde95ccc82a13ebf8bde07e9e9",
+          "23e002f7a5c20e04f814c72f48af6687",
+          "98951e6829091c81f952195216a23b6f",
+          "87a49dab1d0df5bf474cd6f3695de6b3",
+          "45208f9319c26d8e07024c11cd3f5545",
+          "20ad0fe50f2164265ed769329890cfc5",
+          "b8e31dd7d745db8bf422b63f41c1e6b4",
+          "6ee114182fe85564445904187afe3ebe",
+          "573aec46712b50422b340b5a86cb8af1",
+          "5a2ce63d6ed489a5ca4deb6e78ee402c",
+          "75417c4be64c214fe1d789357f311f6a",
+          "9e7bdac47a8285e5d262d2d0f34e313a",
+          "664587a60335db4bc3b15c7d4320ddcf",
+          "6af69da0f158ff7a6c74d5a6a3504c22"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 801.68,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "c44c59667975e37423190efb732a090d",
+          "9808b5e63bed6297de95d136a7a5a749",
+          "0a3578e2d00a4122f72f0b4dfed1c36c",
+          "3af10a73fea9adbebe48d676b69f3d63",
+          "8398c24f07502a557efd7380697b7bc0",
+          "6467c280b89bc4759bd5de840b3aad76",
+          "1885974b611ba95cd8f9d5bcd92bdd8f",
+          "912aeec185021fba827b97ea83376c84",
+          "16bf34a7c231907b6f55a82f94267e74",
+          "e6fe9a3f3fa1a1bd5d8e7e487b2aa5c4",
+          "9a127cfde95ccc82a13ebf8bde07e9e9",
+          "23e002f7a5c20e04f814c72f48af6687",
+          "98951e6829091c81f952195216a23b6f",
+          "87a49dab1d0df5bf474cd6f3695de6b3",
+          "45208f9319c26d8e07024c11cd3f5545",
+          "20ad0fe50f2164265ed769329890cfc5",
+          "b8e31dd7d745db8bf422b63f41c1e6b4",
+          "6ee114182fe85564445904187afe3ebe",
+          "573aec46712b50422b340b5a86cb8af1",
+          "5a2ce63d6ed489a5ca4deb6e78ee402c",
+          "75417c4be64c214fe1d789357f311f6a",
+          "9e7bdac47a8285e5d262d2d0f34e313a",
+          "664587a60335db4bc3b15c7d4320ddcf",
+          "6af69da0f158ff7a6c74d5a6a3504c22"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 806.12,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "1080p-4k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "f492272ea33038955342614e8a48956e",
+          "2208b95e0cf6d38f1a21dddc86f4ae70",
+          "6473d3ce1b74152af5f53fd48e986713",
+          "554cda3389fee7b932b02e416e971c58",
+          "a1a7625b674b8a6d592ecb38821beaec",
+          "6f2346a8d663ebc5b6bcc37a7879915d",
+          "34c22f13093fc1755444f49a4a822af7",
+          "400f2606aa6ab9e6ee647752a44db419",
+          "16694bce28256c4964b2e6a886897289",
+          "13caa6d8000e8ce55679ffe8dcbb4406",
+          "e303e37e48a658f63f4642d1db473b58",
+          "2b72ae0d0be6c0510b088e9c9d771450",
+          "208591e4b5467f5654fcbcb6f5765853",
+          "33ca00c6b2d294e43a019cb396762068",
+          "21d2dca2438c70fc5cfb215bf10fa2df",
+          "6d6baa710c55b55efa26f5b212cfd600",
+          "d362babdf18ed72f639952b2219f64ef",
+          "760df9238207f111ef5488d809006647",
+          "7dd1903e7bf0df8d0bd12ac4eef8bbbe",
+          "b46f20f0d2959e90f7b6bff53dd94bee",
+          "e3db079d0e975e575e139082f17e97e2",
+          "3cf0da0950bd70bf51d0db4de06e53c3",
+          "ddf302252e19ae0ef5565e8831a6700b",
+          "7e7f472fa4df1842220f2d58eb4022e6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1078.21,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "eb79ffac8671db6fa6bb8dad974a9f30",
+          "7c702b1992f2e645e24284585b264cc3",
+          "9a1163cbe8d3a4ea97e73590b3719e3e",
+          "fcecbe8eb5ed0ab3af64ffa4a49afed4",
+          "3d93a44af6d7bcaff61fcca017fb7457",
+          "5a7ad7d26b48704ef7e3e10173991347",
+          "f881915886ae9c6f6c7cc6f39a864078",
+          "e76e57ced90b80724222cff8aabf954e",
+          "8ca7ce7d3271eb948119e360dc99d335",
+          "d9fce7f6b0d821654814068fe2480449",
+          "b5375620803a2cfa6c87327fb96d9b61",
+          "aaa3458c7e3246a446842d6e5212802c",
+          "64016b78ef63daf7d00580abf467c509",
+          "66cf8712b3c7ce87877040eab51872e5",
+          "50d707172d30d3d0a38ce300d7be9a9d",
+          "c77f2ec43e4b1d8a690ae1c51af037b0",
+          "046068ebdf16b1f55fed1c0fe3acdc2a",
+          "0f41f7b0e62a02042021d02a00a4c03b",
+          "54cb4c30f42bd1241d4fc1c81dbc0b06",
+          "136c93cd00694c8d9bf1c4c4f7d37fc3",
+          "38ada57e8820c7329e2e298d5d10cbc0",
+          "0d37ce108d52dc16c5d0942ede096b7f",
+          "62478198a494482a718536d1e0bbb52b",
+          "26b7f3b434e1a6ed9d77166bfd3ff7ba"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1243.82,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "eb79ffac8671db6fa6bb8dad974a9f30",
+          "7c702b1992f2e645e24284585b264cc3",
+          "9a1163cbe8d3a4ea97e73590b3719e3e",
+          "fcecbe8eb5ed0ab3af64ffa4a49afed4",
+          "3d93a44af6d7bcaff61fcca017fb7457",
+          "5a7ad7d26b48704ef7e3e10173991347",
+          "f881915886ae9c6f6c7cc6f39a864078",
+          "e76e57ced90b80724222cff8aabf954e",
+          "8ca7ce7d3271eb948119e360dc99d335",
+          "d9fce7f6b0d821654814068fe2480449",
+          "b5375620803a2cfa6c87327fb96d9b61",
+          "aaa3458c7e3246a446842d6e5212802c",
+          "64016b78ef63daf7d00580abf467c509",
+          "66cf8712b3c7ce87877040eab51872e5",
+          "50d707172d30d3d0a38ce300d7be9a9d",
+          "c77f2ec43e4b1d8a690ae1c51af037b0",
+          "046068ebdf16b1f55fed1c0fe3acdc2a",
+          "0f41f7b0e62a02042021d02a00a4c03b",
+          "54cb4c30f42bd1241d4fc1c81dbc0b06",
+          "136c93cd00694c8d9bf1c4c4f7d37fc3",
+          "38ada57e8820c7329e2e298d5d10cbc0",
+          "0d37ce108d52dc16c5d0942ede096b7f",
+          "62478198a494482a718536d1e0bbb52b",
+          "26b7f3b434e1a6ed9d77166bfd3ff7ba"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1247.3,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "1080p-4k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "f492272ea33038955342614e8a48956e",
+          "2208b95e0cf6d38f1a21dddc86f4ae70",
+          "6473d3ce1b74152af5f53fd48e986713",
+          "554cda3389fee7b932b02e416e971c58",
+          "a1a7625b674b8a6d592ecb38821beaec",
+          "6f2346a8d663ebc5b6bcc37a7879915d",
+          "34c22f13093fc1755444f49a4a822af7",
+          "400f2606aa6ab9e6ee647752a44db419",
+          "16694bce28256c4964b2e6a886897289",
+          "13caa6d8000e8ce55679ffe8dcbb4406",
+          "e303e37e48a658f63f4642d1db473b58",
+          "2b72ae0d0be6c0510b088e9c9d771450",
+          "208591e4b5467f5654fcbcb6f5765853",
+          "33ca00c6b2d294e43a019cb396762068",
+          "21d2dca2438c70fc5cfb215bf10fa2df",
+          "6d6baa710c55b55efa26f5b212cfd600",
+          "d362babdf18ed72f639952b2219f64ef",
+          "760df9238207f111ef5488d809006647",
+          "7dd1903e7bf0df8d0bd12ac4eef8bbbe",
+          "b46f20f0d2959e90f7b6bff53dd94bee",
+          "e3db079d0e975e575e139082f17e97e2",
+          "3cf0da0950bd70bf51d0db4de06e53c3",
+          "ddf302252e19ae0ef5565e8831a6700b",
+          "7e7f472fa4df1842220f2d58eb4022e6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1078.21,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "f6b8ebd5fa74ff5fe574981896a94b62",
+          "061a1f2590cbec01fb7fdc679ac6099c",
+          "b04825e500a1f55247637f72cd4ca412",
+          "2e011df766ccaf35531b3e38d1d70e32",
+          "9e5150aa43c30f7a8ab930895670ef90",
+          "84a6eaa20f6a6028640b37a3a8d7c760",
+          "e16c1bf46deade5d899d453aeb3a92a0",
+          "605b460b9df47d2d83e36e0e6d6b6a3c",
+          "18da2a02e8e602652a39825ffecd6af0",
+          "cc8b871d1b2a112adea1399a15e68805",
+          "68ea18809d57c385a173708cc5b4bff8",
+          "9de152a56a2a3b17cc8846e0c9fac69f",
+          "1ca71739ee1c33bd45cfffec2b295dc7",
+          "c88f8cac0ea2fdd184c9149e706ea201",
+          "ca457f806e3d77c5e2536a86f56023b5",
+          "8d45634f9c15838fc31430a03ff2c363",
+          "8e41da36dfb131ffc7fdce4da3e55874",
+          "95b75ddc7c63f54a43e4063033a14c41",
+          "f3fd9bf40f214c0959dc8a56397ceb17",
+          "9c1a9065cfd13d4246fa6915ff88550c",
+          "97879abcedb5c6401ae261a96998e499",
+          "960e68977b9766ae5ccd57502123b3d2",
+          "9be10f281c6fe4a17c3d6a9af60a472e",
+          "372c19f4b377765c7f1e4e4bf18d602f"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1112.62,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 24,
+        "hashes": [
+          "f6b8ebd5fa74ff5fe574981896a94b62",
+          "061a1f2590cbec01fb7fdc679ac6099c",
+          "b04825e500a1f55247637f72cd4ca412",
+          "2e011df766ccaf35531b3e38d1d70e32",
+          "9e5150aa43c30f7a8ab930895670ef90",
+          "84a6eaa20f6a6028640b37a3a8d7c760",
+          "e16c1bf46deade5d899d453aeb3a92a0",
+          "605b460b9df47d2d83e36e0e6d6b6a3c",
+          "18da2a02e8e602652a39825ffecd6af0",
+          "cc8b871d1b2a112adea1399a15e68805",
+          "68ea18809d57c385a173708cc5b4bff8",
+          "9de152a56a2a3b17cc8846e0c9fac69f",
+          "1ca71739ee1c33bd45cfffec2b295dc7",
+          "c88f8cac0ea2fdd184c9149e706ea201",
+          "ca457f806e3d77c5e2536a86f56023b5",
+          "8d45634f9c15838fc31430a03ff2c363",
+          "8e41da36dfb131ffc7fdce4da3e55874",
+          "95b75ddc7c63f54a43e4063033a14c41",
+          "f3fd9bf40f214c0959dc8a56397ceb17",
+          "9c1a9065cfd13d4246fa6915ff88550c",
+          "97879abcedb5c6401ae261a96998e499",
+          "960e68977b9766ae5ccd57502123b3d2",
+          "9be10f281c6fe4a17c3d6a9af60a472e",
+          "372c19f4b377765c7f1e4e4bf18d602f"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1113.0,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    }
+  ],
+  "failures": 0,
+  "count": 12
+}

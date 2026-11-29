@@ -1,0 +1,7 @@
+input,signal,nscale_max_fine_rmse_vs_neural_teacher,nscale_min_fine_energy_ratio,fast_fine_rmse_vs_fast_teacher,fast_detail_energy_ratio
+1080p,SDR,0.386,91.5%,0.528,94.9%
+1080p,HDR10,0.816,100.2%,0.957,98.2%
+720p,SDR,0.393,91.7%,0.398,98.5%
+720p,HDR10,1.315,88.7%,0.837,99.8%
+480p,SDR,0.404,92.2%,0.346,99.0%
+480p,HDR10,1.008,85.1%,0.706,100.0%

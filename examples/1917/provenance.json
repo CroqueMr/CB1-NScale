@@ -1,0 +1,57 @@
+{
+  "scene": "1917",
+  "source_frame": 34,
+  "signal": "HDR10",
+  "view": "Common SDR display conversion applied to exact HDR render previews; stills, not live display measurements",
+  "files": {
+    "720p-input.webp": {
+      "sha256": "6347db890a2dfe9780305f06f54eb6ac6f3ee6428d134481d4ede0341c597615",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "720p-nscale.webp": {
+      "sha256": "0f5d8375fe912e612a36672ae437674e2da06abc62ab130d340e0519b8a4b61e",
+      "size": [
+        3840,
+        2160
+      ]
+    },
+    "1080p-input.webp": {
+      "sha256": "219c419a83040785339d19af9b43cff188553668dfe168fb9141079bb54ac69f",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "1080p-nscale.webp": {
+      "sha256": "9d718a426b837d0af13ae73797089530c91652083c89d9e8b8290909fe7add34",
+      "size": [
+        3840,
+        2160
+      ]
+    },
+    "uhd-master.webp": {
+      "sha256": "c3081d31b3c5b62658f7490663d68a134e8f647d77796e410a467090dab37821",
+      "size": [
+        3840,
+        2160
+      ]
+    },
+    "480p-input.webp": {
+      "sha256": "210f72d1ad296ccab7a9fe199b9ee6cb0e1fa5ccd9f2e561f3287b48e7eb5ffe",
+      "size": [
+        854,
+        480
+      ]
+    },
+    "480p-nscale.webp": {
+      "sha256": "97db65243645a68dec1bc712bb245b9442eded9cead9c98a721b629a936dac00",
+      "size": [
+        3840,
+        2160
+      ]
+    }
+  }
+}

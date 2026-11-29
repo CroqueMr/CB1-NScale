@@ -1,0 +1,32 @@
+{
+  "source": "1917 v1.0 1080p example",
+  "crop": [
+    46,
+    26,
+    1828,
+    1028
+  ],
+  "target": [
+    3840,
+    2160
+  ],
+  "measurements": [
+    {
+      "profile": "nscale",
+      "interior_code_rmse": 0.053000397980213165,
+      "mean_abs_code_error": 0.0028090423907140916,
+      "p99_abs_code_error": 0.0,
+      "max_abs_code_error": 1,
+      "pass": true
+    },
+    {
+      "profile": "nscale-fast",
+      "interior_code_rmse": 0.0525948666036129,
+      "mean_abs_code_error": 0.002766220005769753,
+      "p99_abs_code_error": 0.0,
+      "max_abs_code_error": 1,
+      "pass": true
+    }
+  ],
+  "failures": 0
+}

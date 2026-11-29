@@ -1,0 +1,5015 @@
+{
+  "gpu": "RTX 5090",
+  "runtime": "FFmpeg/libplacebo Vulkan",
+  "frames_per_trial": 1,
+  "cases": [
+    {
+      "case": "480p-4k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/480p/sdr.glsl",
+      "native": [
+        1708,
+        960
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "916a568bd9e85be94b4a9800369e4515"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 605.01,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7693bfb50209736a6833d5ade5061bf9"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 864.97,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7693bfb50209736a6833d5ade5061bf9"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 884.71,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "480p-4k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/sdr.glsl",
+      "native": [
+        3416,
+        1920
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "916a568bd9e85be94b4a9800369e4515"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 605.01,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "cde43f2949150d84a18eeda3bc5f96d1"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 572.39,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "cde43f2949150d84a18eeda3bc5f96d1"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 645.81,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "480p-4k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/480p/hdr10.glsl",
+      "native": [
+        1708,
+        960
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "83bcc0809af6f8748f6b223514c606f6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 585.13,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "4a77d9d45d797b7878442aaa8b8d6154"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 908.36,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "4a77d9d45d797b7878442aaa8b8d6154"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 837.77,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "480p-4k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/hdr10.glsl",
+      "native": [
+        3416,
+        1920
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "83bcc0809af6f8748f6b223514c606f6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 585.13,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "0332409dea3bbeedce2bf7d12dcefcf7"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 563.95,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "0332409dea3bbeedce2bf7d12dcefcf7"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 564.59,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "720p-4k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/720p/sdr.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400,
+          14745600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "cd315fae242d3d2a7106254b365e17f8"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 503.83,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5c00c3d0e5ff957a142368c51e57f9fd"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 663.38,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5c00c3d0e5ff957a142368c51e57f9fd"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 661.45,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "720p-4k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "cd315fae242d3d2a7106254b365e17f8"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 503.83,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5343f877884dd324da8b8fa279b0d2d6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 520.35,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5343f877884dd324da8b8fa279b0d2d6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 530.68,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "720p-4k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/720p/hdr10.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400,
+          14745600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ed3f0baff253d73686e54db4ef5d7738"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 514.89,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c1d1eaede70244798a5bdce456e66c88"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 711.45,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c1d1eaede70244798a5bdce456e66c88"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 709.14,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "720p-4k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ed3f0baff253d73686e54db4ef5d7738"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 514.89,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "6dff90ed85148fc38ccb6136bc5f03e4"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 554.15,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "6dff90ed85148fc38ccb6136bc5f03e4"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 559.61,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "1080p-4k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "d67d3533dfca942be147dc209b7866d0"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 502.69,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "2963ed3e4cc3d7a907c423ec8318fe37"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 621.59,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "2963ed3e4cc3d7a907c423ec8318fe37"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 620.15,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "1080p-4k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "d67d3533dfca942be147dc209b7866d0"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 502.69,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c44c59667975e37423190efb732a090d"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 522.9,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c44c59667975e37423190efb732a090d"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 527.76,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "1080p-4k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "f492272ea33038955342614e8a48956e"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 524.31,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "eb79ffac8671db6fa6bb8dad974a9f30"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 678.62,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "eb79ffac8671db6fa6bb8dad974a9f30"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 672.37,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "1080p-4k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "f492272ea33038955342614e8a48956e"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 524.31,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "f6b8ebd5fa74ff5fe574981896a94b62"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 549.32,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "f6b8ebd5fa74ff5fe574981896a94b62"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 572.67,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "physical-crop-2.1x",
+      "source": [
+        1828,
+        1028
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        3656,
+        2056
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          30066944,
+          30066944
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "9eb77bfcf90cf176ff9d92703169996c"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 504.23,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "d477eb8dc71e37a5f7884964bf9995ef"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 623.65,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "physical-crop-2.1x",
+      "source": [
+        1828,
+        1028
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        3656,
+        2056
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "9eb77bfcf90cf176ff9d92703169996c"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 504.23,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a075c448ab7c6502164840621a60ae8f"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 527.75,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "physical-crop-2.1x",
+      "source": [
+        1828,
+        1028
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        3656,
+        2056
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          30066944,
+          30066944
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c8afe9ffe4e66928e50855c7a608d39b"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 527.72,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "46e356e07db2ee4206dc1d40bd001621"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 665.25,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "physical-crop-2.1x",
+      "source": [
+        1828,
+        1028
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        3656,
+        2056
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c8afe9ffe4e66928e50855c7a608d39b"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 527.72,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "1dddee577f57468e29e62d66e2c08194"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 544.37,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1080p-8k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ff29623f7f74d2d30f61b280f3b280e8"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 568.25,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "979fa3369c8c128d4b447c4017111a13"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 682.07,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1080p-8k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ff29623f7f74d2d30f61b280f3b280e8"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 568.25,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "086c767f0e1028900396c8ea502742ca"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 585.39,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1080p-8k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c95a6f5f64739bf972a2229c97a4c8d1"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 640.94,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "021fb0480085a79d0d3ca6f7cef4ae75"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 784.46,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1080p-8k",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c95a6f5f64739bf972a2229c97a4c8d1"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 640.94,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "f507aae31f53d309696988d194a1a3e7"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 657.24,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "4k-8k",
+      "source": [
+        3840,
+        2160
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        7680,
+        4320
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          132710400,
+          132710400
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "b156336f4eaca9afb88ae5876674aca5"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 578.61,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "026c08d2a49afd77c36934088a74da43"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 695.61,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "4k-8k",
+      "source": [
+        3840,
+        2160
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        7680,
+        4320
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "b156336f4eaca9afb88ae5876674aca5"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 578.61,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "4202462adfa7490a8f95620855d008af"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 596.05,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "4k-8k",
+      "source": [
+        3840,
+        2160
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        7680,
+        4320
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          132710400,
+          132710400
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "68cf51e0e4c8dd4007714cd5748c1681"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 664.92,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ca2e2574166fe109aadb6f183b98173a"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 826.29,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "4k-8k",
+      "source": [
+        3840,
+        2160
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        7680,
+        4320
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "68cf51e0e4c8dd4007714cd5748c1681"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 664.92,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "690c45337e23bf9b92a8b78d644dd825"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 688.55,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-720p",
+      "source": [
+        1279,
+        719
+      ],
+      "target": [
+        2559,
+        1439
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/720p/sdr.glsl",
+      "native": [
+        2558,
+        1438
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22070424,
+          22070424,
+          14713616
+        ],
+        "max_texture_extent": 2559
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ecc202751ab76b7170687a058e5782be"
+        ],
+        "dimensions": [
+          2559,
+          1439
+        ],
+        "wall_ms": 515.78,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5b07354e9d71855e77c7e81fd22fa374"
+        ],
+        "dimensions": [
+          2559,
+          1439
+        ],
+        "wall_ms": 684.91,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-720p",
+      "source": [
+        1279,
+        719
+      ],
+      "target": [
+        2559,
+        1439
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/sdr.glsl",
+      "native": [
+        3837,
+        2157
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3837
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ecc202751ab76b7170687a058e5782be"
+        ],
+        "dimensions": [
+          2559,
+          1439
+        ],
+        "wall_ms": 515.78,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7ea58defc377af350d616cdd4af2c53b"
+        ],
+        "dimensions": [
+          2559,
+          1439
+        ],
+        "wall_ms": 553.21,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-720p",
+      "source": [
+        1279,
+        719
+      ],
+      "target": [
+        2559,
+        1439
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/720p/hdr10.glsl",
+      "native": [
+        2558,
+        1438
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22070424,
+          22070424,
+          14713616
+        ],
+        "max_texture_extent": 2559
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "e151eac03fe731ae9d4ed3b4e3d81fad"
+        ],
+        "dimensions": [
+          2559,
+          1439
+        ],
+        "wall_ms": 516.42,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "73956ac5cb2d344b2804e4195dde7453"
+        ],
+        "dimensions": [
+          2559,
+          1439
+        ],
+        "wall_ms": 702.76,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-720p",
+      "source": [
+        1279,
+        719
+      ],
+      "target": [
+        2559,
+        1439
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/hdr10.glsl",
+      "native": [
+        3837,
+        2157
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3837
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "e151eac03fe731ae9d4ed3b4e3d81fad"
+        ],
+        "dimensions": [
+          2559,
+          1439
+        ],
+        "wall_ms": 516.42,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5de10f9cea8d1bf4b66301aac46d61be"
+        ],
+        "dimensions": [
+          2559,
+          1439
+        ],
+        "wall_ms": 559.11,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-480p",
+      "source": [
+        853,
+        479
+      ],
+      "target": [
+        3839,
+        2159
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/480p/sdr.glsl",
+      "native": [
+        1706,
+        958
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16343480,
+          16343480,
+          6537392
+        ],
+        "max_texture_extent": 3839
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "23dd6b8eec7d3343b4fc3d6877b59847"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 508.93,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5efca684a8fc24df610214713ef80b0c"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 1694.64,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-480p",
+      "source": [
+        853,
+        479
+      ],
+      "target": [
+        3839,
+        2159
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/sdr.glsl",
+      "native": [
+        3412,
+        1916
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3839
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "23dd6b8eec7d3343b4fc3d6877b59847"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 508.93,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ae5739ad1c803c7dffd3822e82b95821"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 727.08,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-480p",
+      "source": [
+        853,
+        479
+      ],
+      "target": [
+        3839,
+        2159
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/480p/hdr10.glsl",
+      "native": [
+        1706,
+        958
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16343480,
+          16343480,
+          6537392
+        ],
+        "max_texture_extent": 3839
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "51d8179a0278470d1a3c94de336f43bd"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 553.93,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "cebec82825204528ba6374a8ab2f391b"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 1741.51,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-480p",
+      "source": [
+        853,
+        479
+      ],
+      "target": [
+        3839,
+        2159
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/hdr10.glsl",
+      "native": [
+        3412,
+        1916
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3839
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "51d8179a0278470d1a3c94de336f43bd"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 553.93,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "b2b2574ded6dd1e4e3e419c075a335b7"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 696.92,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-1080p",
+      "source": [
+        1919,
+        1079
+      ],
+      "target": [
+        3839,
+        2159
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        3838,
+        2158
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33129616,
+          33129616
+        ],
+        "max_texture_extent": 3839
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7f6cc9728e006a59470e8f11e20495bf"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 535.02,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "58ddf9dbb87bcb8c5c1b5070240dbd6b"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 1006.46,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-1080p",
+      "source": [
+        1919,
+        1079
+      ],
+      "target": [
+        3839,
+        2159
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        3838,
+        2158
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3839
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7f6cc9728e006a59470e8f11e20495bf"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 535.02,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "881d02e9530befaf14a80a2c1d850568"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 603.35,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-1080p",
+      "source": [
+        1919,
+        1079
+      ],
+      "target": [
+        3839,
+        2159
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        3838,
+        2158
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33129616,
+          33129616
+        ],
+        "max_texture_extent": 3839
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "b25ed612434b7e9a5a62ef7876881548"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 573.76,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "08b8b6393444b46cf74cb0bd183a7b4e"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 1147.46,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "odd-1080p",
+      "source": [
+        1919,
+        1079
+      ],
+      "target": [
+        3839,
+        2159
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        3838,
+        2158
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3839
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "b25ed612434b7e9a5a62ef7876881548"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 573.76,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "47bf3dc5324236364738761be5bb55f7"
+        ],
+        "dimensions": [
+          3839,
+          2159
+        ],
+        "wall_ms": 642.28,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "scope",
+      "source": [
+        1920,
+        804
+      ],
+      "target": [
+        3840,
+        1608
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        3840,
+        1608
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          24698880,
+          24698880
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ccf3e965c5835a95e7a771c56250c38d"
+        ],
+        "dimensions": [
+          3840,
+          1608
+        ],
+        "wall_ms": 497.99,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "d3638a319b37dbc970d42ae74644f4eb"
+        ],
+        "dimensions": [
+          3840,
+          1608
+        ],
+        "wall_ms": 986.04,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "scope",
+      "source": [
+        1920,
+        804
+      ],
+      "target": [
+        3840,
+        1608
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        3840,
+        1608
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ccf3e965c5835a95e7a771c56250c38d"
+        ],
+        "dimensions": [
+          3840,
+          1608
+        ],
+        "wall_ms": 497.99,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "0a55e2796d62a0f89bb8a0332743faf7"
+        ],
+        "dimensions": [
+          3840,
+          1608
+        ],
+        "wall_ms": 576.57,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "scope",
+      "source": [
+        1920,
+        804
+      ],
+      "target": [
+        3840,
+        1608
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        1608
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          24698880,
+          24698880
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "b99f35ddbefdd1f4c46ee8ac5ae08c7d"
+        ],
+        "dimensions": [
+          3840,
+          1608
+        ],
+        "wall_ms": 526.28,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "75845c8bb0d47fca5fbd446489559644"
+        ],
+        "dimensions": [
+          3840,
+          1608
+        ],
+        "wall_ms": 1107.86,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "scope",
+      "source": [
+        1920,
+        804
+      ],
+      "target": [
+        3840,
+        1608
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        1608
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "b99f35ddbefdd1f4c46ee8ac5ae08c7d"
+        ],
+        "dimensions": [
+          3840,
+          1608
+        ],
+        "wall_ms": 526.28,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7d6b2f12e54fe7f5448a94d1ca47cdf3"
+        ],
+        "dimensions": [
+          3840,
+          1608
+        ],
+        "wall_ms": 588.29,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "480p-1080p",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/480p/sdr.glsl",
+      "native": [
+        1708,
+        960
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 1920
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "acdb8c83709794ab1db3570b2b0bc037"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 484.38,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a84419a7a24dd8c73311c41666c298bd"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 813.49,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "480p-1080p",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/sdr.glsl",
+      "native": [
+        3416,
+        1920
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3416
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "acdb8c83709794ab1db3570b2b0bc037"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 484.38,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "0a0fb7aeb5df6633ed7ce4b158ed4120"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 544.85,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "480p-1080p",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/480p/hdr10.glsl",
+      "native": [
+        1708,
+        960
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 1920
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "af749da9f944e047e9a04d4995589056"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 487.4,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "1008af91b8ab718e8cc1f0a678378a2c"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 843.23,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "480p-1080p",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/hdr10.glsl",
+      "native": [
+        3416,
+        1920
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3416
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "af749da9f944e047e9a04d4995589056"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 487.4,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c5be1ac050d990661aca25ad3bf96f89"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 544.74,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-1080p",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/720p/sdr.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400
+        ],
+        "max_texture_extent": 2560
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "d0286ee76c40ed91bfaa00222106e354"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 485.38,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5095adcdf10a4aa00246ec999018cbe4"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 678.66,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-1080p",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "d0286ee76c40ed91bfaa00222106e354"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 485.38,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "f30f3f76b703c82c10a70c276476e908"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 541.51,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-1080p",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/720p/hdr10.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400
+        ],
+        "max_texture_extent": 2560
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "6163dedcece7db630e3ca7221847477e"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 498.3,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ffef53f2ca808cb4cbf02b947beb061c"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 690.75,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-1080p",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "6163dedcece7db630e3ca7221847477e"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 498.3,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "367cc74a39ec19beff74c1d89ba43379"
+        ],
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "wall_ms": 538.41,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-1440p",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        2560,
+        1440
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/720p/sdr.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400
+        ],
+        "max_texture_extent": 2560
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7f7db2080cdf5393d4dddf69927b0e99"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 492.92,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "fcb40fbfdccb801db77c4fb2d0b5483f"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 666.87,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-1440p",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        2560,
+        1440
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7f7db2080cdf5393d4dddf69927b0e99"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 492.92,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "00c666cf4a9ed829437002478dac15c7"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 526.05,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-1440p",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        2560,
+        1440
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/720p/hdr10.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400
+        ],
+        "max_texture_extent": 2560
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "bcb803d20528bae87266b940e9fa95ca"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 522.93,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "64be347877d260d42a04858368117bcd"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 690.63,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-1440p",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        2560,
+        1440
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "bcb803d20528bae87266b940e9fa95ca"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 522.93,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7c9e724006e22a669ff0e60f8bf8a735"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 543.21,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1080p-1440p",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        2560,
+        1440
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a0480417df73d34a459ffce7133186fc"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 493.91,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "8159c72bb5b9e69c8c7c7ab5fa22003d"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 624.55,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1080p-1440p",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        2560,
+        1440
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a0480417df73d34a459ffce7133186fc"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 493.91,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "9d3268bf9319e269b212718d6ca1b813"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 532.79,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1080p-1440p",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        2560,
+        1440
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5596a21770b6cefa09cd05ab748be48b"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 511.01,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "527e7fc8ecf32d5120605cca6461be71"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 666.32,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1080p-1440p",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        2560,
+        1440
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5596a21770b6cefa09cd05ab748be48b"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 511.01,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "3738e1384ceef28191f933088f77fb20"
+        ],
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "wall_ms": 547.37,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1440p-4k",
+      "source": [
+        2560,
+        1440
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        5120,
+        2880
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          58982400,
+          58982400
+        ],
+        "max_texture_extent": 5120
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "86e0464dcf3b2b06057361ca096a6b59"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 509.32,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "fa02d00e261fcd5286256cfec8432968"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1008.32,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1440p-4k",
+      "source": [
+        2560,
+        1440
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        5120,
+        2880
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 5120
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "86e0464dcf3b2b06057361ca096a6b59"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 509.32,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "0ef95f6e73b0391821e5594d3c44cafc"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 633.5,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1440p-4k",
+      "source": [
+        2560,
+        1440
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        5120,
+        2880
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          58982400,
+          58982400
+        ],
+        "max_texture_extent": 5120
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "459c90d26662f87e4e2976e09aa46e73"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 537.2,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "10b326d3bbc129bab5e94c1d6eea4acb"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1125.46,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "1440p-4k",
+      "source": [
+        2560,
+        1440
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        5120,
+        2880
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 5120
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "459c90d26662f87e4e2976e09aa46e73"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 537.2,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "6d628b0b1903059b4a36525846473632"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 613.56,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "576p-2160p",
+      "source": [
+        720,
+        576
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/480p/sdr.glsl",
+      "native": [
+        1440,
+        1152
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16588800,
+          16588800,
+          6635520
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "97fbd165150ca00e08a715f7b7aefd74"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 497.56,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "85a57962727afd410fb5f655eec78d76"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1690.71,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "576p-2160p",
+      "source": [
+        720,
+        576
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/sdr.glsl",
+      "native": [
+        2880,
+        2304
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "97fbd165150ca00e08a715f7b7aefd74"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 497.56,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "88071d35ef1811509dfabff82b6de763"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 665.81,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "576p-2160p",
+      "source": [
+        720,
+        576
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/480p/hdr10.glsl",
+      "native": [
+        1440,
+        1152
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16588800,
+          16588800,
+          6635520
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "46404fa5181c285b1de52ed97fa4f92f"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 518.89,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "23378713ffb3399adc9500c2ce091e81"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 1713.26,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "576p-2160p",
+      "source": [
+        720,
+        576
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/hdr10.glsl",
+      "native": [
+        2880,
+        2304
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "46404fa5181c285b1de52ed97fa4f92f"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 518.89,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "0ce3b26005b7b5ba90b6a2e086ad5812"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 691.53,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "portrait",
+      "source": [
+        480,
+        854
+      ],
+      "target": [
+        1080,
+        1920
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/480p/sdr.glsl",
+      "native": [
+        960,
+        1708
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 1920
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "2fe03b72f9491fcfe00eef29633a2ba6"
+        ],
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "wall_ms": 491.74,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a9be1272a93bd5949675a24c37fff299"
+        ],
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "wall_ms": 1701.96,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "portrait",
+      "source": [
+        480,
+        854
+      ],
+      "target": [
+        1080,
+        1920
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/sdr.glsl",
+      "native": [
+        1920,
+        3416
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 4270
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "2fe03b72f9491fcfe00eef29633a2ba6"
+        ],
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "wall_ms": 491.74,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "44c27b074c9d6942929a61dae3a98af1"
+        ],
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "wall_ms": 639.13,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "portrait",
+      "source": [
+        480,
+        854
+      ],
+      "target": [
+        1080,
+        1920
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/480p/hdr10.glsl",
+      "native": [
+        960,
+        1708
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 1920
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "18a6e368874a82b64f3dbbfb87339094"
+        ],
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "wall_ms": 494.73,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "2cf08385e6ff13f3cccd25d30201173f"
+        ],
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "wall_ms": 1709.04,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "portrait",
+      "source": [
+        480,
+        854
+      ],
+      "target": [
+        1080,
+        1920
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/hdr10.glsl",
+      "native": [
+        1920,
+        3416
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 4270
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "18a6e368874a82b64f3dbbfb87339094"
+        ],
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "wall_ms": 494.73,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "6e70346a4ff5d1fdef09314415ae7468"
+        ],
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "wall_ms": 651.13,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "mixed-axes",
+      "source": [
+        1024,
+        768
+      ],
+      "target": [
+        1920,
+        720
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/720p/sdr.glsl",
+      "native": [
+        2048,
+        1536
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          18874368,
+          18874368
+        ],
+        "max_texture_extent": 2048
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c5c6e662aae1fa38c1b483f12e77bf54"
+        ],
+        "dimensions": [
+          1920,
+          720
+        ],
+        "wall_ms": 504.33,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ebcedc503b24415dd4a44a466402dfaf"
+        ],
+        "dimensions": [
+          1920,
+          720
+        ],
+        "wall_ms": 1246.27,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "mixed-axes",
+      "source": [
+        1024,
+        768
+      ],
+      "target": [
+        1920,
+        720
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/sdr.glsl",
+      "native": [
+        3072,
+        2304
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c5c6e662aae1fa38c1b483f12e77bf54"
+        ],
+        "dimensions": [
+          1920,
+          720
+        ],
+        "wall_ms": 504.33,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c5c424a723f6d0e42ce5a9228a04b3e7"
+        ],
+        "dimensions": [
+          1920,
+          720
+        ],
+        "wall_ms": 641.78,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "mixed-axes",
+      "source": [
+        1024,
+        768
+      ],
+      "target": [
+        1920,
+        720
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/720p/hdr10.glsl",
+      "native": [
+        2048,
+        1536
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          18874368,
+          18874368
+        ],
+        "max_texture_extent": 2048
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "3e369bacdfca062e5c138aee525d3630"
+        ],
+        "dimensions": [
+          1920,
+          720
+        ],
+        "wall_ms": 505.29,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "3a89c0f9f93eaabca1774462f9a5bc20"
+        ],
+        "dimensions": [
+          1920,
+          720
+        ],
+        "wall_ms": 1156.62,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "mixed-axes",
+      "source": [
+        1024,
+        768
+      ],
+      "target": [
+        1920,
+        720
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/hdr10.glsl",
+      "native": [
+        3072,
+        2304
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "3e369bacdfca062e5c138aee525d3630"
+        ],
+        "dimensions": [
+          1920,
+          720
+        ],
+        "wall_ms": 505.29,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c075365aaf34b3dfd7449a85d2e34632"
+        ],
+        "dimensions": [
+          1920,
+          720
+        ],
+        "wall_ms": 629.73,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "480p-8k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/480p/sdr.glsl",
+      "native": [
+        1708,
+        960
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "e63511e055bc8c68173caa2739bc889f"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 557.03,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "7f63bde7125c4f0e03bff9fe2a636f58"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 889.55,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "480p-8k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/sdr.glsl",
+      "native": [
+        3416,
+        1920
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "e63511e055bc8c68173caa2739bc889f"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 557.03,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "383eb127851e7a0185f451f881d87bd2"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 610.25,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "480p-8k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/480p/hdr10.glsl",
+      "native": [
+        1708,
+        960
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          16396800,
+          16396800,
+          6558720
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a72d117ac5f7945c3705043a5ff28833"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 638.46,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "8db698144eaa3077e6ca7d466f2c7968"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 975.77,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "480p-8k",
+      "source": [
+        854,
+        480
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/480p/hdr10.glsl",
+      "native": [
+        3416,
+        1920
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a72d117ac5f7945c3705043a5ff28833"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 638.46,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a0a3d07fdb51e47ad2ba5ecdce9dc7d1"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 673.38,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-8k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/720p/sdr.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400,
+          14745600
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "3399870d0da6fa284ab8c12ff5d856c6"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 569.7,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "5beb81b0d2882a65bbfe451f3188cdbe"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 755.33,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-8k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "3399870d0da6fa284ab8c12ff5d856c6"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 569.7,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "c0f7e3171511bdafaa62f84233bcac0e"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 568.7,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-8k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/720p/hdr10.glsl",
+      "native": [
+        2560,
+        1440
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          22118400,
+          22118400,
+          14745600
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a6dbe43ecd4b4013d9564fa9a43b49f2"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 615.51,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "f3f138a3ffd0d42fb6988e291ec9a9c5"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 843.53,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "720p-8k",
+      "source": [
+        1280,
+        720
+      ],
+      "target": [
+        7680,
+        4320
+      ],
+      "crop": null,
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/720p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a6dbe43ecd4b4013d9564fa9a43b49f2"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 615.51,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "d3f894b2ed5aa84d3b4d0a4fa9cb3bc4"
+        ],
+        "dimensions": [
+          7680,
+          4320
+        ],
+        "wall_ms": 667.72,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "viewport-crop-2.1x",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": [
+        46,
+        26,
+        1828,
+        1028
+      ],
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "d80ce1ac0bae1925b8fa33865549930d"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 504.35,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "2245fade26ef06860586627831230966"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 623.67,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "2245fade26ef06860586627831230966"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 618.25,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "viewport-crop-2.1x",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": [
+        46,
+        26,
+        1828,
+        1028
+      ],
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "d80ce1ac0bae1925b8fa33865549930d"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 504.35,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a553a8be4e970e369c24e423589ceff6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 523.89,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "a553a8be4e970e369c24e423589ceff6"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 527.28,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "viewport-crop-2.1x",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": [
+        46,
+        26,
+        1828,
+        1028
+      ],
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          33177600,
+          33177600
+        ],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "0deeec1a0dbc158d85468e97d72d85ed"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 522.78,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "e08f8b75df2a5a715887cfc61e52b9ab"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 671.06,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "e08f8b75df2a5a715887cfc61e52b9ab"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 669.06,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "viewport-crop-2.1x",
+      "source": [
+        1920,
+        1080
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": [
+        46,
+        26,
+        1828,
+        1028
+      ],
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        3840,
+        2160
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 3840
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "0deeec1a0dbc158d85468e97d72d85ed"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 522.78,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "14814c68291ad5108c81e875d8f80041"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 555.4,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "original": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "14814c68291ad5108c81e875d8f80041"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 549.53,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pixel_identical": true,
+      "pass": true
+    },
+    {
+      "case": "viewport-4k-crop",
+      "source": [
+        3840,
+        2160
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": [
+        400,
+        225,
+        3040,
+        1710
+      ],
+      "signal": "SDR",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/sdr.glsl",
+      "native": [
+        7680,
+        4320
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          132710400,
+          132710400
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "910f8cb55cf561c902b0848426848069"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 531.02,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ff51ab5815270403521397004dcfe82f"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 677.61,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "viewport-4k-crop",
+      "source": [
+        3840,
+        2160
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": [
+        400,
+        225,
+        3040,
+        1710
+      ],
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/sdr.glsl",
+      "native": [
+        7680,
+        4320
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "910f8cb55cf561c902b0848426848069"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 531.02,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "2b88f395244a490acb79d381d9a3af1f"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 570.76,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "viewport-4k-crop",
+      "source": [
+        3840,
+        2160
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": [
+        400,
+        225,
+        3040,
+        1710
+      ],
+      "signal": "HDR10",
+      "profile": "nscale",
+      "model": "models/nscale/1080p/hdr10.glsl",
+      "native": [
+        7680,
+        4320
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [
+          132710400,
+          132710400
+        ],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ace7747587f6930eafe959d211bef563"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 570.85,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "4ca46ddb21e6569b0e940a8370f0546d"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 738.1,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "case": "viewport-4k-crop",
+      "source": [
+        3840,
+        2160
+      ],
+      "target": [
+        3840,
+        2160
+      ],
+      "crop": [
+        400,
+        225,
+        3040,
+        1710
+      ],
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "model": "models/nscale-fast/1080p/hdr10.glsl",
+      "native": [
+        7680,
+        4320
+      ],
+      "requirements": {
+        "storage_buffers_bytes": [],
+        "max_texture_extent": 7680
+      },
+      "baseline": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "ace7747587f6930eafe959d211bef563"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 570.85,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "candidate": {
+        "returncode": 0,
+        "frames": 1,
+        "hashes": [
+          "920377337260a447ee821718aceba4c0"
+        ],
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "wall_ms": 602.2,
+        "gpu_verified": true,
+        "errors": []
+      },
+      "pass": true
+    }
+  ],
+  "failures": 0,
+  "count": 88
+}

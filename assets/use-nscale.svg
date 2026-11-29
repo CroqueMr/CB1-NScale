@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="44" viewBox="0 0 375 44" role="img" aria-label="Use CB1 NScale in LibreELEC × CB1">
+  <rect x="1" y="1" width="373" height="42" rx="6" fill="#1d2124" stroke="#67e28e"/>
+  <g fill="#67e28e" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="700">
+    <text x="19" y="27.5">Use CB1 NScale in LibreELEC × CB1</text>
+    <path d="M343 22h13m-6-6 6 6-6 6" fill="none" stroke="#67e28e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

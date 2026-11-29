@@ -1,0 +1,193 @@
+{
+  "name": "CB1 NScale",
+  "version": "1.0",
+  "credit": "Developed by CroqueMr",
+  "license": "CC-BY-ND-4.0",
+  "additional_permissions": "PORTING.md",
+  "output": [
+    3840,
+    2160
+  ],
+  "models": [
+    {
+      "profile": "nscale",
+      "input": [
+        1920,
+        1080
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "SDR",
+      "nominal_processing_bits": 8,
+      "shader": "models/nscale/1080p/sdr.glsl",
+      "shader_sha256": "a3540ae2297d71758694d19f8943451da4c2671bcda74d8459104abb72516a0e"
+    },
+    {
+      "profile": "nscale",
+      "input": [
+        1920,
+        1080
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "HDR10",
+      "nominal_processing_bits": 10,
+      "shader": "models/nscale/1080p/hdr10.glsl",
+      "shader_sha256": "f0632fc9d2a5b7f9d9f547f58d215dbcbad288ad696181920fd4189867166d93"
+    },
+    {
+      "profile": "nscale",
+      "input": [
+        1280,
+        720
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "SDR",
+      "nominal_processing_bits": 8,
+      "shader": "models/nscale/720p/sdr.glsl",
+      "shader_sha256": "48db72bb7ee5aa98e816047fcf21e12aac31d6e66af7078b216d1e3f160665a9"
+    },
+    {
+      "profile": "nscale",
+      "input": [
+        1280,
+        720
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "HDR10",
+      "nominal_processing_bits": 10,
+      "shader": "models/nscale/720p/hdr10.glsl",
+      "shader_sha256": "24fb1db799b9f47a65bc5f06ddccfce1c258370196480e069d4c0a7547e9a2fa"
+    },
+    {
+      "profile": "nscale",
+      "input": [
+        854,
+        480
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "SDR",
+      "nominal_processing_bits": 8,
+      "shader": "models/nscale/480p/sdr.glsl",
+      "shader_sha256": "d48aafa5926af3cc10c5473658159085308d18b6f67174fc1e37ef1855b648c1"
+    },
+    {
+      "profile": "nscale",
+      "input": [
+        854,
+        480
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "HDR10",
+      "nominal_processing_bits": 10,
+      "shader": "models/nscale/480p/hdr10.glsl",
+      "shader_sha256": "438a91fc1b165b1a4b68f006b9480e054cd362c3388a544c5d337271e69ff0e2"
+    },
+    {
+      "profile": "nscale-fast",
+      "input": [
+        1920,
+        1080
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "SDR",
+      "nominal_processing_bits": 8,
+      "shader": "models/nscale-fast/1080p/sdr.glsl",
+      "shader_sha256": "27e4c695d845a3ddc85a4a58cf0ea2801fcfb4a909f2ee595c95a3f2dbf6f691"
+    },
+    {
+      "profile": "nscale-fast",
+      "input": [
+        1920,
+        1080
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "HDR10",
+      "nominal_processing_bits": 10,
+      "shader": "models/nscale-fast/1080p/hdr10.glsl",
+      "shader_sha256": "f1fa21a1c848be2422c19a632bfe0fe6162902abde7cacb5c5bb4d2c273211c0"
+    },
+    {
+      "profile": "nscale-fast",
+      "input": [
+        1280,
+        720
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "SDR",
+      "nominal_processing_bits": 8,
+      "shader": "models/nscale-fast/720p/sdr.glsl",
+      "shader_sha256": "43972745bb4fa3a68541bcc2bdc632d5ea9627da67822d26b3f0d1e8a72643ef"
+    },
+    {
+      "profile": "nscale-fast",
+      "input": [
+        1280,
+        720
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "HDR10",
+      "nominal_processing_bits": 10,
+      "shader": "models/nscale-fast/720p/hdr10.glsl",
+      "shader_sha256": "e6589361275f30b381218e6e86349bb1fb9ff1925c58c88ca71bb743c9d7ceee"
+    },
+    {
+      "profile": "nscale-fast",
+      "input": [
+        854,
+        480
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "SDR",
+      "nominal_processing_bits": 8,
+      "shader": "models/nscale-fast/480p/sdr.glsl",
+      "shader_sha256": "7f49864b8e85e956baeebfb79863c82140fa5ea11cf5a968d663d1728d34509e"
+    },
+    {
+      "profile": "nscale-fast",
+      "input": [
+        854,
+        480
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "HDR10",
+      "nominal_processing_bits": 10,
+      "shader": "models/nscale-fast/480p/hdr10.glsl",
+      "shader_sha256": "83dad76e84e8bd8e3f638449c287067345b843517b0337ad6313c10f3efcc84d"
+    }
+  ]
+}

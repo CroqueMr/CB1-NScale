@@ -1,0 +1,274 @@
+{
+  "cases": [
+    {
+      "case": "physical-crop-2.1x",
+      "signal": "SDR",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.15989982405881165,
+        0.1329738065025481
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "physical-crop-2.1x",
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.15721443971199278,
+        0.12597427594153032
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "physical-crop-2.1x",
+      "signal": "HDR10",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.11327653825765083,
+        0.17974463985973443
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "physical-crop-2.1x",
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.07460795499764572,
+        0.15641398898236503
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "viewport-crop-2.1x",
+      "signal": "SDR",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.1598477445941171,
+        0.13299140000680154
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "viewport-crop-2.1x",
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.15704160919347032,
+        0.12613480658001208
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "viewport-crop-2.1x",
+      "signal": "HDR10",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.11313093351577663,
+        0.17976162624847802
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "viewport-crop-2.1x",
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.07459995617227833,
+        0.15641498578213486
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "odd-720p",
+      "signal": "SDR",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.054724226591361,
+        0.04833995360974086
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "odd-720p",
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.06509480428104553,
+        0.05254942547225028
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "odd-720p",
+      "signal": "HDR10",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.06904732333089214,
+        0.07548035467789305
+      ],
+      "network_active": true,
+      "pass": true,
+      "untiled_cubic_pixel_identical": true,
+      "max_cubic_code_error": 0
+    },
+    {
+      "case": "odd-720p",
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.04765176196082166,
+        0.02811340027960796
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "portrait",
+      "signal": "SDR",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.007015463016614376,
+        0.02993297620082558
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "portrait",
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.06762367308192552,
+        0.07467498361870639
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "portrait",
+      "signal": "HDR10",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.035778856190177066,
+        0.04797060988937574
+      ],
+      "network_active": true,
+      "pass": true,
+      "untiled_cubic_pixel_identical": true,
+      "max_cubic_code_error": 0
+    },
+    {
+      "case": "portrait",
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.02868130058288898,
+        0.014981674880345963
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "scope",
+      "signal": "SDR",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.08661857814172436,
+        0.01711085244937749
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "scope",
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.0469053815550069,
+        0.012279757097132915
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "scope",
+      "signal": "HDR10",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.013141997659204208,
+        0.059084800518803604
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "scope",
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.02327563632024976,
+        0.036244464567403156
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "4k-8k",
+      "signal": "SDR",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.11120265762247072,
+        0.019912261885110638
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "4k-8k",
+      "signal": "SDR",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.04779012788367254,
+        0.014400507941672913
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "4k-8k",
+      "signal": "HDR10",
+      "profile": "nscale",
+      "max_shift_px": [
+        0.016175817264866055,
+        0.06154863975416447
+      ],
+      "network_active": true,
+      "pass": true
+    },
+    {
+      "case": "4k-8k",
+      "signal": "HDR10",
+      "profile": "nscale-fast",
+      "max_shift_px": [
+        0.0257457278316906,
+        0.03903000011450786
+      ],
+      "network_active": true,
+      "pass": true
+    }
+  ],
+  "count": 24,
+  "failures": 0
+}

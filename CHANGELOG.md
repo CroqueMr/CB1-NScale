@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added four [CB1 NScale 1.1 candidate shaders](models/1.1/manifest.json) for exact 2× and 3× scaling to UHD in SDR and HDR10. The 1.0 models, Fast profile and geometry API are unchanged.
+
 ## v1.0
 
 - First frozen release of CB1 NScale and CB1 NScale Fast.

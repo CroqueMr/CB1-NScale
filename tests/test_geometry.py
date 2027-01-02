@@ -18,6 +18,28 @@ class GeometryTests(unittest.TestCase):
             self.assertNotIn("weight", model)
         self.assertFalse(list((ROOT / "models").rglob("*.pt")))
 
+    def test_frozen_11_candidates(self):
+        manifest = json.loads((ROOT / "models/1.1/manifest.json").read_text())
+        self.assertEqual(len(manifest["models"]), 4)
+        for scale in (2, 3):
+            w, h = 3840 // scale, 2160 // scale
+            for signal in ("SDR", "HDR10"):
+                with self.subTest(scale=scale, signal=signal):
+                    model, = (m for m in manifest["models"]
+                              if m["input"] == [w, h] and m["signal"] == signal)
+                    self.assertEqual(model["output"], [3840, 2160])
+                    self.assertEqual(model["shader"], f"models/1.1/x{scale}/{signal.lower()}.glsl")
+                    data = (ROOT / model["shader"]).read_bytes()
+                    self.assertEqual(hashlib.sha256(data).hexdigest(), model["shader_sha256"])
+                    hooks = data.decode("ascii").split("//!HOOK ")[1:]
+                    self.assertTrue(hooks)
+                    for hook in hooks:
+                        plane = hook.splitlines()[0]
+                        self.assertIn(plane, ("LUMA", "CHROMA"))
+                        name, x, y = ("LUMA", w, h) if plane == "LUMA" else ("HOOKED", w // 2, h // 2)
+                        self.assertIn(f"//!WHEN {name}.w {x} = {name}.h {y} = * "
+                                      "OUTPUT.w 3840 = * OUTPUT.h 2160 = *", hook.splitlines())
+
     def test_exact_geometry_reuses_original_bytes(self):
         for model in MODELS:
             with self.subTest(model=model["shader"]):

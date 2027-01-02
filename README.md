@@ -6,6 +6,19 @@ CB1 NScale integration has been validated in an instrumented LibreELEC × CB1 te
 
 CB1 NScale is a neural video upscaler focused on **reconstructing the UHD master as faithfully as possible** — including small defects, grain, subtle imperfections, fine textures and the original edge character. It aims to restore definition rather than beautify or indiscriminately sharpen the original. Reconstructing missing information is inherently ambiguous: similarity to the master is the objective.
 
+## CB1 NScale 1.1 candidates
+
+These four frozen shaders are available on `main` for testing. They are separate from the 1.0 models and the earlier 1.1 beta. Long playback stability and GPU frame times for this set remain unconfirmed.
+
+| Exact input → output | SDR | HDR10 (PQ) |
+| --- | --- | --- |
+| 1920×1080 → 3840×2160 (2×) | [SDR 2×](models/1.1/x2/sdr.glsl) | [HDR10 2×](models/1.1/x2/hdr10.glsl) |
+| 1280×720 → 3840×2160 (3×) | [SDR 3×](models/1.1/x3/sdr.glsl) | [HDR10 3×](models/1.1/x3/hdr10.glsl) |
+
+Use a compute-capable libplacebo renderer with **10-bit limited-range YUV 4:2:0**. Load one matching shader. The host must check signal and pixel format before loading, since the shader checks dimensions only. Preserve chroma location and HDR metadata. The 2× HDR10 shader leaves chroma scaling to the host.
+
+See the [1.1 manifest](models/1.1/manifest.json) for file paths and SHA-256 hashes. The geometry API, Fast profile, examples and benchmark tables below still use **1.0**.
+
 ## Models
 
 - **CB1 NScale** — the fidelity-oriented model.

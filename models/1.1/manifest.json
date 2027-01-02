@@ -1,0 +1,68 @@
+{
+  "name": "CB1 NScale",
+  "version": "1.1",
+  "status": "frozen candidates",
+  "credit": "Developed by CroqueMr",
+  "license": "CC-BY-ND-4.0",
+  "additional_permissions": "PORTING.md",
+  "input_format": "yuv420p10le",
+  "range": "limited",
+  "models": [
+    {
+      "profile": "nscale",
+      "input": [
+        1920,
+        1080
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "SDR",
+      "shader": "models/1.1/x2/sdr.glsl",
+      "shader_sha256": "a0121f8b3bd523e1f43b80bcaf6ef0435a48e0b145227133918c361d3148c244"
+    },
+    {
+      "profile": "nscale",
+      "input": [
+        1920,
+        1080
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "HDR10",
+      "shader": "models/1.1/x2/hdr10.glsl",
+      "shader_sha256": "52cf38ab84a3ad6eca355e5796b348b91d1b898354c4e7e21730d7a2bfc62bec"
+    },
+    {
+      "profile": "nscale",
+      "input": [
+        1280,
+        720
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "SDR",
+      "shader": "models/1.1/x3/sdr.glsl",
+      "shader_sha256": "9b52e56009d25e54d09c3da2a4536222bada4efbaef34f07032d9000e12db2bc"
+    },
+    {
+      "profile": "nscale",
+      "input": [
+        1280,
+        720
+      ],
+      "output": [
+        3840,
+        2160
+      ],
+      "signal": "HDR10",
+      "shader": "models/1.1/x3/hdr10.glsl",
+      "shader_sha256": "f043562f9f6244a665376eb556b0e13142d169250a49157779226affcfca3a16"
+    }
+  ]
+}
